@@ -1,4 +1,4 @@
-Welcome to the English word! goog good study ! day day up! 
+When the going gets tough, the tough get going. Seebohm CAaroline, British writer 艰难之路，唯勇者行。
 
 # 2017 Q3
 ## Aug
