@@ -3,7 +3,7 @@
 # 2017 Q3
 ## Aug
 ### 23.
-   I can't afford a new car． 我买不起一部新车。 
+  it was nice today and it was in a good mood .今天天气不错，心情也不错。
 ### 24.
      
        
