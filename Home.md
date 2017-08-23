@@ -3,7 +3,8 @@
 # 2017 Q3
 ## Aug
 ### 23.
-  it was nice today and it was in a good mood .今天天气不错，心情也不错。
+  it was nice today and it was in a good mood .今天天气不错，心情也不错.
+  made a decision do not know if is right. 做了一个决定，不知道是否正确.
 ### 24.
      
        
