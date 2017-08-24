@@ -15,7 +15,11 @@ It might rain today ,take your umbrella with you. 今天好像要下雨，带上
 Don't forget to locked the door when you leave. 走的时候记得锁门  
 It's sunny outside , I hope you feel the same way.外面的阳光真好，我希望你的心情也如此.
 Tomorrow is Friday , We will have a good rest. 明天是周五，我们即将可以好好休息.
+
+
 All you have to do is take care of yourself，do your job well and stay independent。你要做的就是照顾好自己，把工作做好并且保持独立。
+
+
 
 
 ### 25.
