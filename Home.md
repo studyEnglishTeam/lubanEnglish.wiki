@@ -18,6 +18,8 @@ Tomorrow is Friday , We will have a good rest. 明天是周五，我们即将可
 
 
 All you have to do is take care of yourself，do your job well and stay independent。你要做的就是照顾好自己，把工作做好并且保持独立。
+I hope you can do something without regret。我希望你可以不留遗憾的去做一件事。
+
 
 
 
