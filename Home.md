@@ -13,5 +13,7 @@ I am in a bad mood today。 我今天心情不太好.
 I hope i can become better。我希望自己变得越来越好.  
 It might rain today ,take your umbrella with you. 今天好像要下雨，带上伞吧  
 Don't forget to locked the door when you leave. 走的时候记得锁门  
+It's sunny outside , I hope you feel the same way.外面的阳光真好，我希望你的心情也如此.
+Tomorrow is Friday , We will have a good rest. 明天是周五，我们即将可以好好休息.
 ### 25.
        
