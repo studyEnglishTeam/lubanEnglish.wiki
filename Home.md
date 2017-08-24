@@ -11,5 +11,6 @@ I hope this is a quick meeting。    我希望这是一个简短的会议.
 ### 24.
 I am in a bad mood today。 我今天心情不太好.                                                                             
 I hope i can become better。我希望自己变得越来越好.  
+It might rain today ,take your umbrella with you. 今天好像要下雨，带上伞吧  
 ### 25.
        
