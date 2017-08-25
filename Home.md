@@ -26,4 +26,6 @@ I hope you can do something without regret。我希望你可以不留遗憾的�
 
 
 ### 25.
+I am looking forward to （attending） your birthday party. 我很期待参加你的生日趴。
+Could you type up this document for me ？你能为我打印这份文件吗？
        
