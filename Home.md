@@ -28,4 +28,11 @@ I hope you can do something without regret。我希望你可以不留遗憾的�
 ### 25.
 I am looking forward to （attending） your birthday party. 我很期待参加你的生日趴。
 Could you type up this document for me ？你能为我打印这份文件吗？
+
+How do i get to the bus station？公交站怎么走？
+
+A good beginning is half of success，but if you do not a good start，we try a bad start，because of a bad start to start a lot better than never。好的开始是成功的一半，但是如果没有好的开始，那么不妨试试坏的开始，因为一个坏的开始要比永远没有开始好多了。
+
+
+
        
