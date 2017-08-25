@@ -21,10 +21,6 @@ All you have to do is take care of yourself，do your job well and stay independ
 
 I hope you can do something without regret。我希望你可以不留遗憾的去做一件事。
 
-
-
-
-
 ### 25.
 I am looking forward to （attending） your birthday party. 我很期待参加你的生日趴。      
 Could you type up this document for me ？你能为我打印这份文件吗？
@@ -36,6 +32,9 @@ A good beginning is half of success，but if you do not a good start，we try a 
 I can’t take my eyes off of you。我情不自禁的一直看着你。
 
 I can’t stop thinking about you。我无法停止想你，脑海中都是你。
+
+I could hardly speak． 我简直说不出话来  
+I will be more careful． 我会小心一些的  
 
 
        
