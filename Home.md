@@ -33,6 +33,9 @@ How do i get to the bus station？公交站怎么走？
 
 A good beginning is half of success，but if you do not a good start，we try a bad start，because of a bad start to start a lot better than never。好的开始是成功的一半，但是如果没有好的开始，那么不妨试试坏的开始，因为一个坏的开始要比永远没有开始好多了。
 
+I can’t take my eyes off of you。我情不自禁的一直看着你。
+
+I can’t stop thinking about you。我无法停止想你，脑海中都是你。
 
 
        
