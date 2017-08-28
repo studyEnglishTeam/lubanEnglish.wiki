@@ -42,7 +42,10 @@ I made a decision and didn't know whether it was right or not。我做了一个�
 
 ### 28.
 
-Can i have a  windows seat，please？ 能给我一个靠窗的位置吗
+Can i have a  windows seat，please？ 能给我一个靠窗的位置吗？
+
+When do i need to board？我什么时候开始登机？
+
 
 
 
