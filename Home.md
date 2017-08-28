@@ -46,6 +46,8 @@ Can i have a  windows seat，please？ 能给我一个靠窗的位置吗？
 
 When do i need to board？我什么时候开始登机？
 
+Is my flight on time？我的飞机会准点起飞吗？
+
 
 
 
