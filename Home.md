@@ -48,6 +48,9 @@ When do i need to board？我什么时候开始登机？
 
 Is my flight on time？我的飞机会准点起飞吗？
 
+It seems like it rains every time we plan to zoo! 似乎我们每次计划去动物园时，天都会下雨！      
+I love you not for who you are, but for who i am with you  我爱你不是因为你是谁，而是我在你面前可以是谁
+
 
 
 
