@@ -40,6 +40,9 @@ I will be more careful． 我会小心一些的
 
 I made a decision and didn't know whether it was right or not。我做了一个决定不知道是否是对的。
 
+### 28.
+
+Can i have a  windows seat，please？ 能给我一个靠窗的位置吗
 
 
 
