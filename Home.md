@@ -53,7 +53,7 @@ I love you not for who you are, but for who i am with you  我爱你不是因为
 a new start,come on 一个新的开始 加油  
 Today is valentine's day and bless everyone 今天是情人节，祝福大家
 
-###29
+### 29.
 
 I'd like to have some local food!  我想尝试一下当地食物.   
 Is there a Chinese restaurant around here ?  这附近有中国餐馆吗 ？
