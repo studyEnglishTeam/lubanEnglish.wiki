@@ -58,7 +58,7 @@ Today is valentine's day and bless everyone 今天是情人节，祝福大家
 I'd like to have some local food!  我想尝试一下当地食物.   
 Is there a Chinese restaurant around here ?  这附近有中国餐馆吗 ？     
 Could you recommend a nice restaurant near here？能推荐一家附近口碑不错的餐厅吗？
-
+Did you sty up late last night ？你昨晚是不是熬夜了？  
 
 
 
