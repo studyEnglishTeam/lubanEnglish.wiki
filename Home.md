@@ -65,6 +65,8 @@ You're wearing your sweater inside out.你毛衣穿反了
 
 I wonder if you have time this evening？我想知道你今晚是否有空？
 
+Would you be interested in dinner with me？今晚能请你吃个饭吗
+
 
 
        
