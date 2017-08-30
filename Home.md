@@ -67,6 +67,8 @@ I wonder if you have time this evening？我想知道你今晚是否有空？
 
 Would you be interested in dinner with me？今晚能请你吃个饭吗
 
+Which kind of restaurant do you prefer，Chinese or Western？你喜欢吃中餐还是西餐
+
 
 
        
