@@ -71,8 +71,10 @@ Which kind of restaurant do you prefer，Chinese or Western？你喜欢吃中餐
 
 I want to go to Monkey Island and look at the monkeys 我想去猴岛看猴子.    
 
-This is an excellent zoo. They have all kinds of monkeys here. 这回一个蛮好的动物园，他们有各个种类的猴子.
+This is an excellent zoo. They have all kinds of monkeys here. 这回一个蛮好的动物园，他们有各个种类的猴子.  
 
+How much is the fare， please? Thirty cents． Drop it in the box 票多少钱？，三十美分，请把它放到盒子里  
+But somebody told me this is the right bus． I'm going to Park Avenue 但是其他人告诉我是要做这辆车的，我想要去Park Avenue  
 
 
        
