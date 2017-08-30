@@ -59,7 +59,11 @@ I'd like to have some local food!  我想尝试一下当地食物.
 Is there a Chinese restaurant around here ?  这附近有中国餐馆吗 ？     
 Could you recommend a nice restaurant near here？能推荐一家附近口碑不错的餐厅吗？  
 Did you stay up late last night ？你昨晚是不是熬夜了？  
-You're wearing your sweater inside out.你毛衣穿反了  
+You're wearing your sweater inside out.你毛衣穿反了 
+
+### 30. 
+
+I wonder if you have time this evening？我想知道你今晚是否有空？
 
 
 
