@@ -69,6 +69,10 @@ Would you be interested in dinner with me？今晚能请你吃个饭吗
 
 Which kind of restaurant do you prefer，Chinese or Western？你喜欢吃中餐还是西餐
 
+I want to go to Monkey Island and look at the monkeys 我想去猴岛看猴子.    
+
+This is an excellent zoo. They have all kinds of monkeys here. 这回一个蛮好的动物园，他们有各个种类的猴子.
+
 
 
        
