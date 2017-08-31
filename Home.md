@@ -76,5 +76,11 @@ This is an excellent zoo. They have all kinds of monkeys here. 这回一个蛮�
 How much is the fare， please? Thirty cents． Drop it in the box 票多少钱？，三十美分，请把它放到盒子里  
 But somebody told me this is the right bus． I'm going to Park Avenue 但是其他人告诉我是要做这辆车的，我想要去Park Avenue  
 
+### 31.
+
+Can I help you find anything? I am just looking.  有什么我可以帮到你？ 我就看看.   
+
+You have nothing to do tomorrow.  Why not stay out and drink with us? 你明天又没事.为什么不在外面呆一晚和我们一起喝酒？
+
 
        
