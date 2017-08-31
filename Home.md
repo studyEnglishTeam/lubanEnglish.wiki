@@ -85,6 +85,10 @@ what do you have for today's specail ? 今天有什么特殊的么？（如果�
 is there a Chinese restaurant here ?  这附近有中餐馆么？  
 
 
+Did you sleep well last night？你昨晚睡得好吗？
+
+How do you like your steak cooked？你的牛排要几分熟？
+
 ## Sep.
 ### 1.
        
