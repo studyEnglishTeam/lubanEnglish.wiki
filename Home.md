@@ -81,7 +81,7 @@ But somebody told me this is the right bus． I'm going to Park Avenue 但是其
 Can I help you find anything? I am just looking.  有什么我可以帮到你？ 我就看看.   
 
 You have nothing to do tomorrow.  Why not stay out and drink with us? 你明天又没事.为什么不在外面呆一晚和我们一起喝酒？  
-what do you have for today's specail ? 今天有什么特殊的么？（如果在餐厅就是今天有什么特别推荐的么） 
+what do you have for today's specail ? 今天有什么特殊的么？（如果在餐厅就是今天有什么特别推荐的么  
 is there a Chinese restaurant here ?  这附近有中餐馆么？  
 
 
