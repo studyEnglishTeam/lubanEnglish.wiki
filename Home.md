@@ -101,4 +101,6 @@ To make your life happy, you have to make your wife happy. 要想日子过得好
 This is your world, shape it or someone else will. 这是你的世界，塑造它，要么别人会给塑造. 
 
 To be a princess, you have to believe that you are a princess. You've got to walk the way you think a princess would walk. So, you gotta think tall, you gotta smile and wave, and just have fun.
-要想成为公主，你得相信自己就是一个公主。你应该像你所想象中的公主那般为人处世。另外，你得高瞻远嘱，从容不迫，笑对人生。
+要想成为公主，你得相信自己就是一个公主。你应该像你所想象中的公主那般为人处世。另外，你得高瞻远嘱，从容不迫，笑对人生。  
+those big things over there are the dryers. 那边那个大家伙是烘干机  
+I've never used this place before. 我以前从来没用过这个 
