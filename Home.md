@@ -93,4 +93,10 @@ How do you like your steak cooked？你的牛排要几分熟？
 ### 1.
 
 May I have a menu，please？请给我看一下菜单。
+
+Happy wife, happy life 老婆开心，日子舒服.    
+
+To make your life happy, you have to make your wife happy. 要想日子过得好，就得让老婆开心.     
+
+This is your world, shape it or someone else will. 这是你的世界，塑造它，要么别人会给塑造. 
        
