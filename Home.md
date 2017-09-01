@@ -99,4 +99,6 @@ Happy wife, happy life 老婆开心，日子舒服.
 To make your life happy, you have to make your wife happy. 要想日子过得好，就得让老婆开心.     
 
 This is your world, shape it or someone else will. 这是你的世界，塑造它，要么别人会给塑造. 
-       
+
+To be a princess, you have to believe that you are a princess. You've got to walk the way you think a princess would walk. So, you gotta think tall, you gotta smile and wave, and just have fun.
+要想成为公主，你得相信自己就是一个公主。你应该像你所想象中的公主那般为人处世。另外，你得高瞻远嘱，从容不迫，笑对人生。
