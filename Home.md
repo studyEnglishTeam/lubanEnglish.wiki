@@ -91,4 +91,6 @@ How do you like your steak cooked？你的牛排要几分熟？
 
 ## Sep.
 ### 1.
+
+May I have a menu，please？请给我看一下菜单。
        
