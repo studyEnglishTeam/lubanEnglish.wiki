@@ -104,3 +104,7 @@ To be a princess, you have to believe that you are a princess. You've got to wal
 要想成为公主，你得相信自己就是一个公主。你应该像你所想象中的公主那般为人处世。另外，你得高瞻远嘱，从容不迫，笑对人生。  
 those big things over there are the dryers. 那边那个大家伙是烘干机  
 I've never used this place before. 我以前从来没用过这个 
+
+### 2.
+
+Easy come ，easy go。易得者，亦得失。
