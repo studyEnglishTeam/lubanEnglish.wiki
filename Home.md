@@ -117,4 +117,9 @@ I made a mistake and made you unhappy. 我惹你不开心了.
 
 My biggest wish is to make you healthy and happy. 我最大的愿望就是让你健康快乐.  
 
- 
+I like cake and Hawaii pizza。 我喜欢蛋糕和夏威夷披萨。
+
+We should save unnecessary expenses。我们应该节省不必要的开支。
+
+
+Let’s go out to have a din
