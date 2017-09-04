@@ -108,3 +108,11 @@ I've never used this place before. 我以前从来没用过这个
 ### 2.
 
 Easy come ，easy go。易得者，亦得失。
+
+### 3.
+
+I am worried about you when you are ill! 你生病了我很担心你！   
+
+I made a mistake and made you unhappy. 我惹你不开心了.   
+
+My biggest wish is to make you healthy and happy. 我最大的愿望就是让你健康快乐.   
