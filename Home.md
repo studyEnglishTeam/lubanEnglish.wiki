@@ -125,3 +125,7 @@ Let’s go out to have a dinner,shall we?
 my God! you  really bought a lot ?why you need so much ? 我的天 你真的买了这么多，为什么你会需要如此多呢  
 
 I don't kown I want my clothes to be clean  我不知道 我只想让我的衣服变得干净  
+
+### 5.
+
+A
