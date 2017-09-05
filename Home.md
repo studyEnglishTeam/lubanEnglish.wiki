@@ -130,4 +130,6 @@ I don't kown I want my clothes to be clean  我不知道 我只想让我的衣�
 
 I am sorry I am late,this thing just came up at work 对不起我迟到了，不过工作上临时有事.
 
-You cannot find peace by avoiding life. 逃避生活得不到内心的平静.
+You cannot find peace by avoiding life. 逃避生活得不到内心的平静.  
+The machine won't be able to rinse the soap out. 这台机器不能冲洗肥皂了  
+Oh. I guess I didn't know. I have never washed clothes before. 额 我想我不知道 我以前从来没洗过衣服  
