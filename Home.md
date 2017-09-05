@@ -128,4 +128,6 @@ I don't kown I want my clothes to be clean  我不知道 我只想让我的衣�
 
 ### 5.
 
-A
+I am sorry I am late,this thing just came up at work 对不起我迟到了，不过工作上临时有事.
+
+You cannot find peace by avoiding life. 逃避生活得不到内心的平静.
