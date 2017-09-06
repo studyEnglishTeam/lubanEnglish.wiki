@@ -133,9 +133,15 @@ I am sorry I am late,this thing just came up at work 对不起我迟到了，不
 You cannot find peace by avoiding life. 逃避生活得不到内心的平静.  
 The machine won't be able to rinse the soap out. 这台机器不能冲洗肥皂了  
 Oh. I guess I didn't know. I have never washed clothes before. 额 我想我不知道 我以前从来没洗过衣服  
+What is the time for check-out？退房的合适时间？
 
-III
+I would like to book a room。我想预订一个房间。
 
 ### 6.
+ 
+how much is a double room for one night？双人床一晚多少钱？
 
-12233
+There is no hot water in my room。我的房间没有热水。
+
+Ilike the dark night，so that I can feel safe。我喜欢黑夜，这样我会有安全感。
+
