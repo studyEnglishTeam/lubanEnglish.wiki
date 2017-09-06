@@ -148,3 +148,8 @@ I like the dark night，so that I can feel safe。我喜欢黑夜，这样我会
 You make millions of decision that mean nothing and then one day your order takes out and it changes yours life。
 你每天都在做很多看起来毫无意义的决定，但某一天你的某个决定就能改变你的一生。
 
+The secret of a happy marriage is finding the right persion. You kown they are right if you love to be with them all the time.  
+快乐婚姻的秘诀是找到对的人.如果你喜欢一直和他在一起，他就是对的人.
+
+Stupid is as stupid does 只有做了蠢事儿的人，才能叫傻子.
+
