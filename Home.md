@@ -145,3 +145,6 @@ There is no hot water in my room。我的房间没有热水。
 
 Ilike the dark night，so that I can feel safe。我喜欢黑夜，这样我会有安全感。
 
+You make millions of decision that mean nothing and then one day your order takes out and it changes yours life。
+你每天都在做很多看起来毫无意义的决定，但某一天你的某个决定就能改变你的一生。
+
