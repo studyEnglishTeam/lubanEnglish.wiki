@@ -135,3 +135,5 @@ The machine won't be able to rinse the soap out. 这台机器不能冲洗肥皂�
 Oh. I guess I didn't know. I have never washed clothes before. 额 我想我不知道 我以前从来没洗过衣服  
 
 ### 6.
+
+12233
