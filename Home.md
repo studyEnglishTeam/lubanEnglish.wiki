@@ -133,3 +133,5 @@ I am sorry I am late,this thing just came up at work 对不起我迟到了，不
 You cannot find peace by avoiding life. 逃避生活得不到内心的平静.  
 The machine won't be able to rinse the soap out. 这台机器不能冲洗肥皂了  
 Oh. I guess I didn't know. I have never washed clothes before. 额 我想我不知道 我以前从来没洗过衣服  
+
+### 6.
