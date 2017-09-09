@@ -153,7 +153,7 @@ The secret of a happy marriage is finding the right persion. You kown they are r
 
 Stupid is as stupid does 只有做了蠢事儿的人，才能叫傻子.  
 Did you say you never washed clothes before? 你说你以前从来没洗过衣服？  
-In you life ?Are you kidding?Never? 在你的生活中？你在开玩笑？从来没有过？  
+In your life ?Are you kidding? Never? 在你的生活中？你在开玩笑？从来没有过？  
 
 ### 7.
 If I can't hear your heartbeat, you're too far away. 如果我听不见你的心跳，那是因为你离我太远了.   
