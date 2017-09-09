@@ -160,6 +160,13 @@ If I can't hear your heartbeat, you're too far away. 如果我听不见你的心
 We have to postpone the meeting 我们得推迟下会议.   
 Sorry,I can't make it! 抱歉，我去不成！  
 I hope you get better soon.  我希望你快一点好起来.
+
+I have done my hands。我洗过手了。
+I will treat you。我请客。
 ### 8.
 I'll help you learn how to use these machines.   我来帮你学习如何使用这些机器  
 I guess I'll have to be your mother for today.   我想我今天会变成你的“妈妈”了  
+
+You know what I mean？你知道我的意思吗？
+
+May we can get tougher sometime？也许今后我们有机会在一起。
