@@ -161,7 +161,7 @@ We have to postpone the meeting 我们得推迟下会议.
 Sorry,I can't make it! 抱歉，我去不成！  
 I hope you get better soon.  我希望你快一点好起来.
 
-I have done my hands。我洗过手了。
+I have done my hands。我洗过手了。   
 I will treat you。我请客。
 ### 8.
 I'll help you learn how to use these machines.   我来帮你学习如何使用这些机器  
