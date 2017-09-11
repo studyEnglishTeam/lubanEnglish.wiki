@@ -163,6 +163,7 @@ I hope you get better soon.  我希望你快一点好起来.
 
 I have done my hands。我洗过手了。   
 I will treat you。我请客。
+
 ### 8.
 I'll help you learn how to use these machines.   我来帮你学习如何使用这些机器  
 I guess I'll have to be your mother for today.   我想我今天会变成你的“妈妈”了  
@@ -170,8 +171,10 @@ I guess I'll have to be your mother for today.   我想我今天会变成你的�
 You know what I mean？你知道我的意思吗？
 
 May we can get tougher sometime？也许今后我们有机会在一起。
+For some reasons, he has no access to the room. 因为某些原因，他没有权利进这个房间。
+It's not easy to get access to clean water here. 在这里想喝到干净的水不容易.
 
 ### 9.  
 How could you do this to me? 你怎么可以这样对我？（你怎么可以对我做这种事儿？）  
-How could you leave her out on the street in winter? 大冬天的，你怎么可以把她留在街上？
+How could you leave her out on the street in winter? 大冬天的，你怎么可以把她留在街上？  
 I gave you everything, I gave you my heart, how could you you do this to me?我把一切都给你，我把心都交给你了，你怎么能这样对我？
