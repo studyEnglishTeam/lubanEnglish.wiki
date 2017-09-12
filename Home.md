@@ -198,6 +198,8 @@ Excuse me，could I see the menu，please。我能看一下菜单吗？
 I will get you make two copies(a copy) of this. 我需要你给我复印两份(一份)这个.  
 No wonder you can't find anybody here; they are all away at a meeting.  怪不得你找不到一个人，原来他们都开会去了.
    
+American children are more dependent .they do more for themselves. 美国孩子更独立一些，他们都自己做自己的事情  
+But I am from taiwan ,In taiwan ,children must study very hard . 但是我来自台湾，在台湾，孩子们必须努力学习  
 
 
 
