@@ -187,8 +187,8 @@ You will never believe what happened to me at work。你永远想不到我在工
 But when i was twelve ,I started to wash chothes myself 但是当我十二岁的时候，我已经开始自己洗衣服了  
 I know about this fact 我知道这个事情  
 
-How could you lie to me？ 你怎么可以骗我？
-I‘ve been putting on weight these days. 我最近胖了不少.
+How could you lie to me？ 你怎么可以骗我？  
+I‘ve been putting on weight these days. 我最近胖了不少.  
 
 ###12.
 
@@ -196,7 +196,7 @@ Have you got a table for two，please？请问你有两个人的桌子吗？
 Excuse me，could I see the menu，please。我能看一下菜单吗？  
 
 I will get you make two copies(a copy) of this. 我需要你给我复印两份(一份)这个.  
-No wonder you can't find anybody here; they are all away at a meeting.
+No wonder you can't find anybody here; they are all away at a meeting.  怪不得你找不到一个人，原来他们都开会去了.
    
 
 
