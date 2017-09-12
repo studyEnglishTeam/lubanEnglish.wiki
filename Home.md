@@ -187,4 +187,10 @@ You will never believe what happened to me at work。你永远想不到我在工
 But when i was twelve ,I started to wash chothes myself 但是当我十二岁的时候，我已经开始自己洗衣服了  
 I know about this fact 我知道这个事情  
 
+###12.
+
+Have you got a table for two，please？请问你有两个人的桌子吗？
+
+
+Excuse me，could I see the menu，please。我能看一下菜单吗？
 
