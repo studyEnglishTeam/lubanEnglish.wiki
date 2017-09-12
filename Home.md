@@ -1,7 +1,16 @@
+ <script>
+    function ishidden(odiv){
+      var vdiv = document.getElementById(odiv);
+      vdiv.style.display = (vdiv.style.display == 'none')?'block':'none';
+    }
+  </script>
+
 **When the going gets tough, the tough get going. Seebohm CAaroline, British writer 艰难之路，唯勇者行。**
 
 # 2017 Q3
 ## Aug
+<div onclick="ishidden('X')">有东西藏起来了!</div>
+<div id="X" style="display:none;">
 ### 23.
 It is nice today and it is in a good mood .    今天天气不错，心情也不错.  
 made a decision do not know if is right.   做了一个决定，不知道是否正确.  
@@ -88,7 +97,7 @@ is there a Chinese restaurant here ?  这附近有中餐馆么？
 Did you sleep well last night？你昨晚睡得好吗？
 
 How do you like your steak cooked？你的牛排要几分熟？
-
+</div>
 ## Sep.
 ### 1.
 
