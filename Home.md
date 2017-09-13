@@ -202,6 +202,8 @@ No wonder you can't find anybody here; they are all away at a meeting.  怪不�
 American children are more dependent .they do more for themselves. 美国孩子更独立一些，他们都自己做自己的事情  
 But I am from taiwan ,In taiwan ,children must study very hard . 但是我来自台湾，在台湾，孩子们必须努力学习  
 
-
+###13.
+How do you intend to fix this problem? 你打算如何处理这个问题?    
+What do you intend to do this weekday? 这周末你打算去干嘛?   
 
 
