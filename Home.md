@@ -206,4 +206,6 @@ But I am from taiwan ,In taiwan ,children must study very hard . 但是我来自
 How do you intend to fix this problem? 你打算如何处理这个问题?    
 What do you intend to do this weekday? 这周末你打算去干嘛?   
 
+When do you get up everyday？每天你几点起床？
 
+Go straight ahead and turn left at the second crossing。一直往前走，在第二个十字路口往左拐
