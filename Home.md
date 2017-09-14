@@ -210,6 +210,10 @@ When do you get up everyday？每天你几点起床？
 
 Go straight ahead and turn left at the second crossing。一直往前走，在第二个十字路口往左拐  
 
+it is a few minuties after two. 现在两点过几分  
+my watch is fast and your watch is slow  我的表快 你的表慢  
+
+
 ###14.  
 If you could just wait a moment, I will go with you.你要是能够稍微等一下，我就跟你走   
 If you could just see it from our ponit of view,I'm sure you'are agree with me 如果你能站在我的立场看一点，我相信你会认同我的.   
