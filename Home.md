@@ -208,4 +208,8 @@ What do you intend to do this weekday? 这周末你打算去干嘛?
 
 When do you get up everyday？每天你几点起床？
 
-Go straight ahead and turn left at the second crossing。一直往前走，在第二个十字路口往左拐
+Go straight ahead and turn left at the second crossing。一直往前走，在第二个十字路口往左拐  
+
+###14.  
+If you could just wait a moment, I will go with you.你要是能够稍微等一下，我就跟你走   
+If you could just see it from our ponit of view,I'm sure you'are agree with me 如果你能站在我的立场看一点，我相信你会认同我的.   
