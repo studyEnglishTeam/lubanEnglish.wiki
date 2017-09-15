@@ -216,6 +216,12 @@ my watch is fast and your watch is slow  我的表快 你的表慢
 
 ###14.  
 If you could just wait a moment, I will go with you.你要是能够稍微等一下，我就跟你走   
-If you could just see it from our ponit of view,I'm sure you'are agree with me 如果你能站在我的立场看一点，我相信你会认同我的.
+If you could just see it from our ponit of view,I'm sure you'are agree with me 如果你能站在我的立场看一点，我相信你会认同我的.  
 So the mother does everything for the kids. 所以一切事情都是妈妈为孩子做  
-The mother wants her kids to get very good grades at school. 妈妈们希望孩子在学校有个好的分数     
+The mother wants her kids to get very good grades at school. 妈妈们希望孩子在学校有个好的分数   
+
+###15.
+Success is falling nine times and getting up ten 成功就是跌倒九次然后爬起十次.
+I'm going to make a beer run, would you like some? 我要去买点啤酒，要来点吗？
+Action speaks louder than words  行动胜于言语
+  
