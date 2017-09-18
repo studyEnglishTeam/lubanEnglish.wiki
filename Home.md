@@ -234,4 +234,5 @@ Sometimes, happiness does not have to detour。有的时候，快乐不必舍近
 I would rather be a happy fool than a sad sage。做个悲伤的智者，不如做个开心的傻子。
 
 ### 18. 
-
+In a word, the situation is serious.  总而言之，情况很糟糕.   
+I heart you went on a road trip,how was that?  Well,in a word, tired and happy.   听说你们自驾游去了，感觉怎么样？怎么说呢，一句话总结，累并快乐着.
