@@ -232,3 +232,5 @@ Action speaks louder than words  行动胜于言语
 Sometimes, happiness does not have to detour。有的时候，快乐不必舍近求远。
 
 I would rather be a happy fool than a sad sage。做个悲伤的智者，不如做个开心的傻子。
+
+###18. 
