@@ -236,4 +236,4 @@ I would rather be a happy fool than a sad sage。做个悲伤的智者，不如�
 ### 18. 
 In a word, the situation is serious.  总而言之，情况很糟糕.   
 I heart you went on a road trip,how was that?  Well,in a word, tired and happy.   听说你们自驾游去了，感觉怎么样？怎么说呢，一句话总结，累并快乐着.   
-In a word, I was so tired to say anything! 总而言之，我已经累的不想说话了！
+In a word, I was so tired of doing anything! 总而言之，我已经累的不想说话了！
