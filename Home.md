@@ -179,7 +179,7 @@ How could you do this to me? 你怎么可以这样对我？（你怎么可以对
 How could you leave her out on the street in winter? 大冬天的，你怎么可以把她留在街上？  
 I gave you everything, I gave you my heart, how could you you do this to me?我把一切都给你，我把心都交给你了，你怎么能这样对我？
 
-###11.
+### 11.
 
 I still have a bad cold。我感冒还是很严重。
 
@@ -191,7 +191,7 @@ I know about this fact 我知道这个事情
 How could you lie to me？ 你怎么可以骗我？  
 I‘ve been putting on weight these days. 我最近胖了不少.  
 
-###12.
+### 12.
 
 Have you got a table for two，please？请问你有两个人的桌子吗？
 Excuse me，could I see the menu，please。我能看一下菜单吗？  
@@ -202,7 +202,7 @@ No wonder you can't find anybody here; they are all away at a meeting.  怪不�
 American children are more dependent .they do more for themselves. 美国孩子更独立一些，他们都自己做自己的事情  
 But I am from taiwan ,In taiwan ,children must study very hard . 但是我来自台湾，在台湾，孩子们必须努力学习  
 
-###13.    
+### 13.    
 How do you intend to fix this problem? 你打算如何处理这个问题?    
 What do you intend to do this weekday? 这周末你打算去干嘛?   
 
@@ -214,7 +214,7 @@ it is a few minuties after two. 现在两点过几分
 my watch is fast and your watch is slow  我的表快 你的表慢  
 
 
-###14.  
+### 14.  
 If you could just wait a moment, I will go with you.你要是能够稍微等一下，我就跟你走   
 If you could just see it from our ponit of view,I'm sure you'are agree with me 如果你能站在我的立场看一点，我相信你会认同我的.  
 So the mother does everything for the kids. 所以一切事情都是妈妈为孩子做  
@@ -224,7 +224,7 @@ The mother wants her kids to get very good grades at school. 妈妈们希望孩�
 
 Let us give them our sincerest applause and congratulations.让我们用最热烈的掌声及祝贺。
 
-###15.  
+### 15.  
 Success is falling nine times and getting up ten 成功就是跌倒九次然后爬起十次.  
 I'm going to make a beer run, would you like some? 我要去买点啤酒，要来点吗？  
 Action speaks louder than words  行动胜于言语   
@@ -233,5 +233,5 @@ Sometimes, happiness does not have to detour。有的时候，快乐不必舍近
 
 I would rather be a happy fool than a sad sage。做个悲伤的智者，不如做个开心的傻子。
 
-###18. 
+### 18. 
 
