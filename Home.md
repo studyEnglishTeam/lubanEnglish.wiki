@@ -241,9 +241,12 @@ In a word, I was so tired of saying anything! 总而言之，我已经累的不�
 So I hava nerver washed clothes before,you should not laught at me for it 所以我以前从来没有洗过衣服，你不能因为这个嘲笑我  
 i am not laughtingt at you ,but let me ask you something 我没有嘲笑你，但是让我先问你一些问题 
 
-A：What should we cook today？我们今天做什么吃？
-B：I have no idea。我还没有想法。
-A：What about eating out?去外面吃怎么样？
+A：What should we cook today？我们今天做什么吃？ 
+B：I have no idea。我还没有想法。 
+A：What about eating out?去外面吃怎么样？  
 B：I feel  tierd today，I don‘t feel like going out。我感觉很累，我不想去外面。
-A：Let’s order takeout。那我们叫外卖吧。
-B：OK，you call them。好，你打电话吧。
+A：Let’s order takeout。那我们叫外卖吧。  
+B：OK，you call them。好，你打电话吧。  
+
+### 19.  
+
