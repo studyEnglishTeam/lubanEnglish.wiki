@@ -252,4 +252,6 @@ B：OK，you call them。好，你打电话吧。
 How are you going to survive here?  那你要如何在这儿生存  
 I mean, if you can't do anything for yourself.  我的意思是，如果你没办法自己做任何事。  
 
-
+### 20.
+  If you can't cook, if you can't wash clothes, if you can't clean house. 你如果不能煮东西吃，不会洗衣服，不会整理房子  
+  How can you live on your own? 　你要如何自己一个人生活?  
