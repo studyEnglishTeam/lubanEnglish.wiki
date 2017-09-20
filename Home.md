@@ -249,4 +249,7 @@ A：Let’s order takeout。那我们叫外卖吧。
 B：OK，you call them。好，你打电话吧。  
 
 ### 19.  
+How are you going to survive here?  那你要如何在这儿生存  
+I mean, if you can't do anything for yourself.  我的意思是，如果你没办法自己做任何事。  
+
 
