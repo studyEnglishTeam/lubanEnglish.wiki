@@ -266,6 +266,7 @@ How can you live on your own? 　你要如何自己一个人生活?
 Would you linke some soup?你要来点汤吗？  
 No,It's doesn't agree with me,it's too spicy.  不了，这汤不适合我的口味，它太辣了. 
 Is there complimentary water in hotel rooms？酒店房间有免费的水吗？
+
 How much do you charge for a haircut and blowdry？剪发和吹风多少钱？  
 
 ### 21.   
