@@ -277,3 +277,5 @@ You relly screwed up this time! You are fired.  你这次真的搞砸了! 你被
 Some people start to have grey hair when they turn 40s。一些人四十岁之后，就开始有白头发。
 
 I left my keys at home。我把钥匙忘在家里了。
+I don't know ;it's hard ;but I hava to learn 我不知道 是很困难 但是我一定要学习  
+well !I'll help you how to use these machinese;  好的 我会帮助你学习 如何使用这些机器  
