@@ -263,8 +263,14 @@ A：Yes，I thank if you are free you should take part in some sports，it will 
 If you can't cook, if you can't wash clothes, if you can't clean house. 你如果不能煮东西吃，不会洗衣服，不会整理房子  
 How can you live on your own? 　你要如何自己一个人生活?  
 Would you linke some soup?你要来点汤吗？  
-No,It's doesn't agree with me,it's too spicy.  不了，这汤不适合我的口味，它太辣了.   
+No,It's doesn't agree with me,it's too spicy.  不了，这汤不适合我的口味，它太辣了. 
+Is there complimentary water in hotel rooms？酒店房间有免费的水吗？
+How much do you charge for a haircut and blowdry？剪发和吹风多少钱？  
 
 ### 21.   
 I'm counting on you 我就指望你了.  
 You relly screwed up this time! You are fired.  你这次真的搞砸了! 你被解雇了.
+
+Some people start to have grey hair when they turn 40s。一些人四十岁之后，就开始有白头发。
+
+I left my keys at home。我把钥匙忘在家里了。
