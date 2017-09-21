@@ -251,7 +251,11 @@ B：OK，you call them。好，你打电话吧。
 ### 19.  
 How are you going to survive here?  那你要如何在这儿生存  
 I mean, if you can't do anything for yourself.  我的意思是，如果你没办法自己做任何事。  
+Every once in a while I'll treat myself. 我是不是会犒劳下我自己.   
+It's doesn't agree with me.  这东西不太适合我.
 
 ### 20.
-  If you can't cook, if you can't wash clothes, if you can't clean house. 你如果不能煮东西吃，不会洗衣服，不会整理房子  
-  How can you live on your own? 　你要如何自己一个人生活?  
+If you can't cook, if you can't wash clothes, if you can't clean house. 你如果不能煮东西吃，不会洗衣服，不会整理房子  
+How can you live on your own? 　你要如何自己一个人生活?  
+Would you linke some soup?你要来点汤吗？  
+No,It's doesn't agree with me,it's too spicy.  不了，这汤不适合我的口味，它太辣了.   
