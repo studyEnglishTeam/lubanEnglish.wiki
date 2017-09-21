@@ -264,3 +264,6 @@ If you can't cook, if you can't wash clothes, if you can't clean house. 你如�
 How can you live on your own? 　你要如何自己一个人生活?  
 Would you linke some soup?你要来点汤吗？  
 No,It's doesn't agree with me,it's too spicy.  不了，这汤不适合我的口味，它太辣了.   
+
+### 21.   
+I'm counting on you 我就指望你了.  
