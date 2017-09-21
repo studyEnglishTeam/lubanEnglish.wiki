@@ -252,10 +252,10 @@ B：OK，you call them。好，你打电话吧。
 How are you going to survive here?  那你要如何在这儿生存  
 I mean, if you can't do anything for yourself.  我的意思是，如果你没办法自己做任何事。  
 Every once in a while I'll treat myself. 我是不是会犒劳下我自己.   
-It's doesn't agree with me.  这东西不太适合我.
-A：What do you do in your spare time？你业余时间都做什么？
-B：I enjoy reading alone at home ，how about you？我喜欢在家看书，你呢？
-A：I like swimming very much so I spend much of spare time in swimming pools。我非常喜欢游泳，所以我大部分时间都在游泳池。
+It's doesn't agree with me.  这东西不太适合我.   
+A：What do you do in your spare time？你业余时间都做什么？  
+B：I enjoy reading alone at home ，how about you？我喜欢在家看书，你呢？   
+A：I like swimming very much so I spend much of spare time in swimming pools。我非常喜欢游泳，所以我大部分时间都在游泳池。  
 B：Then you must be a good health。那你身体肯定特别棒。
 A：Yes，I thank if you are free you should take part in some sports，it will do your good。是的，我认为如果你有时间可以参加一些体育运动，他对你有好处。
 
