@@ -267,3 +267,4 @@ No,It's doesn't agree with me,it's too spicy.  不了，这汤不适合我的口
 
 ### 21.   
 I'm counting on you 我就指望你了.  
+You relly screwed up this time!  You are fired.  你这次真的搞砸了，你被解雇了.
