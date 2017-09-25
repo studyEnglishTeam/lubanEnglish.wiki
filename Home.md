@@ -284,6 +284,10 @@ well !I'll help you how to use these machinese;  好的 我会帮助你学习 �
 The bottom line is , you are my favorite person 最关键的是，你是我最喜欢的人.    
 The bottom line is , I don't have any cash on more  关键问题是，我根本没钱呀.
 
+Yesterday I ride 19 kilometers is not a bit tired。昨天我骑行了19公里但是一点也不累。
+
+Lately, I'm always mad, and I don't know why。最近我总是莫名其妙生气，但我也不知道为什么。
+
 ### 25.   
 You have a good taste  你真有品味（你眼光不错！）    
 Get me the shirt over there! 给我看一下那边的衬衫！  
