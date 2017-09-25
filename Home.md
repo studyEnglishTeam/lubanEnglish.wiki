@@ -279,3 +279,7 @@ Some people start to have grey hair when they turn 40s。一些人四十岁之�
 I left my keys at home。我把钥匙忘在家里了。
 I don't know ;it's hard ;but I hava to learn 我不知道 是很困难 但是我一定要学习  
 well !I'll help you how to use these machinese;  好的 我会帮助你学习 如何使用这些机器  
+
+### 22. 
+The bottom line is , you are my favorite person 最关键的是，你是我最喜欢的人.    
+The bottom line is , I don't have any cash on more  关键问题是，我根本没钱呀.
