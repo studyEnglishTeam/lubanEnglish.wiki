@@ -283,3 +283,8 @@ well !I'll help you how to use these machinese;  好的 我会帮助你学习 �
 ### 22. 
 The bottom line is , you are my favorite person 最关键的是，你是我最喜欢的人.    
 The bottom line is , I don't have any cash on more  关键问题是，我根本没钱呀.
+
+### 25.   
+You have a good taste  你真有品味（你眼光不错！）    
+Get me the shirt over there! 给我看一下那边的衬衫！  
+sir,I have to say that you have a good taste.  先生  我不得不说，您眼光真棒！   
