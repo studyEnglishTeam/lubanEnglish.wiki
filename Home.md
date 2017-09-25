@@ -299,3 +299,6 @@ I will have a deep sense of frustration sometimes有时候我会有深深的挫�
 
 I think I am not enough excellent。我觉得自己不够优秀。
 
+I guess i'll hava to be your mother for today .我想我今天要做你的妈妈了  
+can you give me some idea what i need to do . 你能给我一点建议 我应该怎么做么？  
+
