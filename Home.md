@@ -291,4 +291,11 @@ Lately, I'm always mad, and I don't know why。最近我总是莫名其妙生气
 ### 25.   
 You have a good taste  你真有品味（你眼光不错！）    
 Get me the shirt over there! 给我看一下那边的衬衫！  
-sir,I have to say that you have a good taste.  先生  我不得不说，您眼光真棒！   
+sir,I have to say that you have a good taste.  先生  我不得不说，您眼光真棒！  
+
+Recently I always feel very tired。最近我总是感觉很累。
+
+I will have a deep sense of frustration sometimes有时候我会有深深的挫败感。
+
+I think I am not enough excellent。我觉得自己不够优秀。
+
