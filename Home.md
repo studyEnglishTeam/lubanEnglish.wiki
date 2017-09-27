@@ -314,3 +314,7 @@ yes , i need to apply for a parking permit? 是的 我要申请一张停车证
 ### 27 
   are you a professor ?你是教授么   
   what? are you kidding? I am only 22 years old? 什么 ？你在开玩笑么？我才22岁  
+
+We will go to the party department。我们要去聚餐了。
+
+Are you reary for tomorrow？你准备好明天的事了么
