@@ -307,3 +307,10 @@ can you give me some idea what i need to do . 你能给我一点建议 我应该
 I will exercise，to learn guitar，economic independent，live into their own envy。我会坚持锻炼，坚持练吉他，经济独立，活成自己羡慕的样子
 
 I will always accompany you around。我会一直陪在你身边
+
+can i help you ?  请问需要帮助么？  
+yes , i need to apply for a parking permit? 是的 我要申请一张停车证  
+
+### 27 
+  are you a professor ?你是教授么   
+  what? are you kidding? I am only 22 years old? 什么 ？你在开玩笑么？我才22岁  
