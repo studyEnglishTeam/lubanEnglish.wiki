@@ -305,3 +305,5 @@ can you give me some idea what i need to do . 你能给我一点建议 我应该
 ### 26.   
 
 I will exercise，to learn guitar，economic independent，live into their own envy。我会坚持锻炼，坚持练吉他，经济独立，活成自己羡慕的样子
+
+I will always accompany you around。我会一直陪在你身边
