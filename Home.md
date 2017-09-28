@@ -323,5 +323,12 @@ We will go to the party department。我们要去聚餐了。
 Are you ready for tomorrow？你准备好明天的事了么
 
 Do you any idea how angry I am?  你知道我有多生气吗?  
-You forgot my birthday! Do you any idea how angry I am?  你竟然忘记了我的生日，你知道我有多生气吗?  
+You forgot my birthday! Do you any idea how angry I am?  你竟然忘记了我的生日，你知道我有多生气吗? 
 
+### 28
+
+I want to go to the street singing，would you like to go with me？我想去街头唱歌，你愿意陪我去吗？
+
+I want to the outside world。我想去看看外面的世界
+
+ 
