@@ -311,6 +311,8 @@ I will always accompany you around。我会一直陪在你身边
 can i help you ?  请问需要帮助么？  
 yes , i need to apply for a parking permit? 是的 我要申请一张停车证  
 
+Finally I get a hold of you. 终于找到你了. 
+
 ### 27 
   are you a professor ?你是教授么   
   what? are you kidding? I am only 22 years old? 什么 ？你在开玩笑么？我才22岁  
