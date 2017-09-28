@@ -315,8 +315,8 @@ Finally I get a hold of you. 终于找到你了.
 You are so unreliable. 你如此的不靠谱.   
 
 ### 27 
-are you a professor ?你是教授么   
-what? are you kidding? I am only 22 years old? 什么 ？你在开玩笑么？我才22岁  
+Are you a professor ?你是教授么   
+What? are you kidding? I am only 22 years old? 什么 ？你在开玩笑么？我才22岁  
 
 We will go to the party department。我们要去聚餐了。
 
