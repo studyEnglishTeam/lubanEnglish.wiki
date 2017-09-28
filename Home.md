@@ -320,7 +320,7 @@ What? are you kidding? I am only 22 years old? 什么 ？你在开玩笑么？�
 
 We will go to the party department。我们要去聚餐了。
 
-Are you reary for tomorrow？你准备好明天的事了么
+Are you ready for tomorrow？你准备好明天的事了么
 
 Do you any idea how angry I am?  你知道我有多生气吗?  
 You forgot my birthday! Do you any idea how angry I am?  你竟然忘记了我的生日，你知道我有多生气吗?  
