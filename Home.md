@@ -333,6 +333,8 @@ I want to the outside world。我想去看看外面的世界
 
 I will accompany you anywhere to do anything. 我会陪你去任何地方做任何事情.  
 
+How about going to Thailand as the first station. 把泰国作为第一站如何
+
 
 
 
