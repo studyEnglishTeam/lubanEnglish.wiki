@@ -329,6 +329,11 @@ You forgot my birthday! Do you any idea how angry I am?  你竟然忘记了我�
 
 I want to go to the street singing，would you like to go with me？我想去街头唱歌，你愿意陪我去吗？
 
-I want to the outside world。我想去看看外面的世界
+I want to the outside world。我想去看看外面的世界  
+
+I will accompany you anywhere to do anything. 我会陪你去任何地方做任何事情.  
+
+
+
 
  
