@@ -333,12 +333,15 @@ I want to the outside world。我想去看看外面的世界
 
 I will accompany you anywhere to do anything. 我会陪你去任何地方做任何事情.  
 
-How about going to Thailand as the first station. 把泰国作为第一站如何
+How about going to Thailand as the first station. 把泰国作为第一站如何  
+But don't you know only professors and students with disabilities can apply for parking permits? 但是你不知道只有学生、教授和身体有残疾的才能申请停车许可证的么？  
+Yes, I know. I have a disability. 是的我知道，我的有残疾    
 
 ### 29.  
 
 It's up to you! 看你咯   
 What should I do? she seems to be relly angry this time!   我该怎么办? 她这次好像真的生气了   
 It's up to you to figure out what your girl wants.  你需要自己弄清楚她想要什么.
-
+My hip was broken last year. And I can't walk well.  我的骨盆去年坏了，现在走路也不太方便  
+Oh, I'm sorry. I didn't know. 对不起我不知道  
  
