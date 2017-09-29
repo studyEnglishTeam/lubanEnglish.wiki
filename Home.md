@@ -314,7 +314,7 @@ yes , i need to apply for a parking permit? 是的 我要申请一张停车证
 Finally I get a hold of you. 终于找到你了.   
 You are so unreliable. 你如此的不靠谱.   
 
-### 27 
+### 27. 
 Are you a professor ?你是教授么   
 What? are you kidding? I am only 22 years old? 什么 ？你在开玩笑么？我才22岁  
 
@@ -325,7 +325,7 @@ Are you ready for tomorrow？你准备好明天的事了么
 Do you any idea how angry I am?  你知道我有多生气吗?  
 You forgot my birthday! Do you any idea how angry I am?  你竟然忘记了我的生日，你知道我有多生气吗? 
 
-### 28
+### 28.   
 
 I want to go to the street singing，would you like to go with me？我想去街头唱歌，你愿意陪我去吗？
 
@@ -335,7 +335,10 @@ I will accompany you anywhere to do anything. 我会陪你去任何地方做任�
 
 How about going to Thailand as the first station. 把泰国作为第一站如何
 
+### 29.  
 
-
+It's up to you! 看你咯   
+What should I do? she seems to be relly angry this time!   我该怎么办? 她这次好像真的生气了   
+It's up to you to figure out what your girl wants.  你需要自己弄清楚她想要什么.
 
  
