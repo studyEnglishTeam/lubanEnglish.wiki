@@ -345,7 +345,17 @@ It's up to you to figure out what your girl wants.  你需要自己弄清楚她�
 My hip was broken last year. And I can't walk well.  我的骨盆去年坏了，现在走路也不太方便  
 Oh, I'm sorry. I didn't know. 对不起我不知道  
 
-### 30. 
+### 30.  
+What can you tell me about this one? 你能给我介绍一下这个吗?   
+Sir, I would like to recommend this car, It is on sale. 先生，我推荐你这辆车，现在促销活动.   
+What can you tell me about this one 那你给我介绍下吧.   
 
-## October.
-### 1. 
+## October. 
+### 9.  
+
+I'm just browsing. 我就逛逛.    
+Sir, What can I do for you, I'm just browsing. 先生，有什么可以帮助你的，我就逛逛.  
+
+### 10.  
+I can't wait to see you.  我迫不及待要见你.    
+Although we are in the same company,but I can't wait to see you when got off work.  虽说我们在同一家公司，但每次下班我都想迫不及待的见你.    
