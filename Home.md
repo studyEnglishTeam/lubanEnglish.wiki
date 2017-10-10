@@ -344,4 +344,8 @@ What should I do? she seems to be relly angry this time!   我该怎么办? 她�
 It's up to you to figure out what your girl wants.  你需要自己弄清楚她想要什么.
 My hip was broken last year. And I can't walk well.  我的骨盆去年坏了，现在走路也不太方便  
 Oh, I'm sorry. I didn't know. 对不起我不知道  
- 
+
+### 30. 
+
+## October.
+### 1. 
