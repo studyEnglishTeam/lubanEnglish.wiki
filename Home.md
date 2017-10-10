@@ -359,3 +359,5 @@ Sir, What can I do for you, I'm just browsing. 先生，有什么可以帮助你
 ### 10.  
 I can't wait to see you.  我迫不及待要见你.    
 Although we are in the same company,but I can't wait to see you when got off work.  虽说我们在同一家公司，但每次下班我都想迫不及待的见你.    
+It's alright. You didn't see me walk to the desk. 没关系，你没看见我从桌子走过来   
+Here is the application form.   这是你的申请表  
