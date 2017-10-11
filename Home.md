@@ -354,7 +354,11 @@ What can you tell me about this one 那你给我介绍下吧.
 ### 9.  
 
 I'm just browsing. 我就逛逛.    
-Sir, What can I do for you, I'm just browsing. 先生，有什么可以帮助你的，我就逛逛.  
+Sir, What can I do for you, I'm just browsing. 先生，有什么可以帮助你的，我就逛逛. 
+
+You can‘t have a better tomorrow，if you don‘t stop thinking about yesturday。如果你无法忘掉昨天，就不会有一个更好的明天。
+
+Do one thing at a time，and do well。 只做一件事，做到最好。
 
 ### 10.  
 I can't wait to see you.  我迫不及待要见你.    
@@ -362,7 +366,14 @@ Although we are in the same company,but I can't wait to see you when got off wor
 It's alright. You didn't see me walk to the desk. 没关系，你没看见我从桌子走过来   
 Here is the application form.   这是你的申请表  
 
+Only by constantly learning and ready, opportunity will stay for you。只有不断的学习并且做好了准备，机会才会为你停留。
+
+How long does it take to go to the city centre？怎么去市中心？
 ### 11.  
 I'm so sorry to have done that.  我很抱歉我做的那件事.   
 I'm really looking forward to watching that movie.  我真的好想看那部电影.   
 You need to get your priorities straight!  你需要分清楚你的轻重缓急！  
+
+How late the department stores are open？商店最晚开到几点？
+
+Where is the nearest supermarket from here？这最近的超市在哪？
