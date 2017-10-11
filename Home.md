@@ -361,3 +361,8 @@ I can't wait to see you.  我迫不及待要见你.
 Although we are in the same company,but I can't wait to see you when got off work.  虽说我们在同一家公司，但每次下班我都想迫不及待的见你.    
 It's alright. You didn't see me walk to the desk. 没关系，你没看见我从桌子走过来   
 Here is the application form.   这是你的申请表  
+
+### 11.  
+I'm so sorry to have done that.  我很抱歉我做的那件事.   
+I'm really looking forward to watching that movie.  我真的好想看那部电影.   
+You need to get your priorities straight!  你需要分清楚你的轻重缓急！  
