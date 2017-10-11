@@ -376,4 +376,6 @@ You need to get your priorities straight!  你需要分清楚你的轻重缓急�
 
 How late the department stores are open？商店最晚开到几点？
 
-Where is the nearest supermarket from here？这最近的超市在哪？
+Where is the nearest supermarket from here？这最近的超市在哪？  
+My permission letter? 我的许可信?  
+Yes, the letter that certifies you have a disability. 是的，许可信是证明你有残疾   
