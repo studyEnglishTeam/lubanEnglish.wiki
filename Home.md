@@ -379,3 +379,7 @@ How late the department stores are open？商店最晚开到几点？
 Where is the nearest supermarket from here？这最近的超市在哪？  
 My permission letter? 我的许可信?  
 Yes, the letter that certifies you have a disability. 是的，许可信是证明你有残疾   
+
+### 12.
+  I will sit over there and fill out the form 我会坐在那边把表格填完  
+  OK I will give it to you a few minutes  好的 我会给一些时间  
