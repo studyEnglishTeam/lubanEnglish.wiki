@@ -383,3 +383,7 @@ Yes, the letter that certifies you have a disability. 是的，许可信是证�
 ### 12.
   I will sit over there and fill out the form 我会坐在那边把表格填完  
   OK I will give it to you a few minutes  好的 我会给一些时间  
+
+Can I have a tour brochure?能给我一个观光册子吗？
+
+Could you show me something in my size? 能给我一个我这么大号的衣服吗？
