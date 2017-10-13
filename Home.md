@@ -387,3 +387,8 @@ Yes, the letter that certifies you have a disability. 是的，许可信是证�
 Can I have a tour brochure?能给我一个观光册子吗？
 
 Could you show me something in my size? 能给我一个我这么大号的衣服吗？
+
+### 13.
+This is not what I am looking for。这不是我要找的。
+
+Where can I check in？我在哪里登机。
