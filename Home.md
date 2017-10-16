@@ -395,3 +395,7 @@ Where can I check in？我在哪里登机。
 
 oh by the way can i applay for any parking lot i want 顺便问下 我可以申请任何我喜欢的地方么？  
 the form has a map on the black you may specify your top four choices 表单后边有个地图，你可以指的你喜欢的四个地方  
+
+### 16. 
+  We will give a spot in the lot that has an opening.  我们会把空缺的位子给你。   
+  I see. Thank you.  我知道了。谢谢你。   
