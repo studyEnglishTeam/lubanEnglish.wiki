@@ -408,6 +408,10 @@ Let's sleep on it 我们再考虑考虑！
   I see. Thank you.  我知道了。谢谢你。   
   He's got a great career path ahead of him!  他的前途无量哦！
   He's relly good looking! 他长得还挺好看的！
+
+How long have you been married？你俩结婚多久了？
+
+Have you heard the weather forecast？你听今天的天气预报了吗？
 ### 17.
    We’d like a table for four, please  我们想要一张能坐四个人的桌子   
    Do you have a reservation, sir?   您有订位么？先生？   
