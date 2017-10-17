@@ -410,4 +410,8 @@ Let's sleep on it 我们再考虑考虑！
   He's relly good looking! 他长得还挺好看的！
 ### 17.
    We’d like a table for four, please  我们想要一张能坐四个人的桌子   
-   Do you have a reservation, sir?   您有订位么？先生？     
+   Do you have a reservation, sir?   您有订位么？先生？   
+
+What a beautiful garden you have。你的花园真漂亮。
+
+How can I improve my spoken English？我怎么能提高我的口语  
