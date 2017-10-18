@@ -419,3 +419,8 @@ Have you heard the weather forecast？你听今天的天气预报了吗？
 What a beautiful garden you have。你的花园真漂亮。
 
 How can I improve my spoken English？我怎么能提高我的口语  
+
+### 18.
+
+Wishing you every success。祝你马到成功。
+
