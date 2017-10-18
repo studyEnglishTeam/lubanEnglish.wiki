@@ -412,7 +412,7 @@ Let's sleep on it 我们再考虑考虑！
 How long have you been married？你俩结婚多久了？
 
 Have you heard the weather forecast？你听今天的天气预报了吗？
-### 17.
+### 17.  
    We’d like a table for four, please  我们想要一张能坐四个人的桌子   
    Do you have a reservation, sir?   您有订位么？先生？   
 
@@ -420,7 +420,15 @@ What a beautiful garden you have。你的花园真漂亮。
 
 How can I improve my spoken English？我怎么能提高我的口语  
 
+I'll have the chicken instead of the fish. 我还是吃鸡肉吧，不吃鱼肉了.     
+It's to late now,I'm about to fly to New York. 现在太晚了，我马上要飞纽约了.  
+
+
 ### 18.
 
-Wishing you every success。祝你马到成功。
+Wishing you every success。祝你马到成功。 
+Are you free Tomorrow?/Are you availiable tomorrow?/Do you have time tomorrow?   你明天有空吗？ 
+I'm about to go into a meeting.  我马上有个会要开
+
+
 
