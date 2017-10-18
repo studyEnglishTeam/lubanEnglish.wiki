@@ -430,5 +430,6 @@ Wishing you every success。祝你马到成功。
 Are you free Tomorrow?/Are you availiable tomorrow?/Do you have time tomorrow?   你明天有空吗？    
 I'm about to go into a meeting.  我马上有个会要开    
 
-
+No, I’m afraid not. Can we sit over there? 没有预约，我能坐在那边么？  
+There’s a table free by the window. 那边靠近窗子有个空闲的桌子  
 
