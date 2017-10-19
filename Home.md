@@ -438,4 +438,6 @@ There’s a table free by the window. 那边靠近窗子有个空闲的桌子
 I spotted your boyfriend at the cafe yesterday. 昨天我在咖啡馆碰到你男朋友了.   
 I heard that you are moving to another city.   我听说你要搬到另外一座城市了.  
 
+When push comes to shove, we often discover that we are much stronger than we think.当压力来临时，你会发现你比你想象的还要强大。
 
+Find your passion。找到自己的激情。
