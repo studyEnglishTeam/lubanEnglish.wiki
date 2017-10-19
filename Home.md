@@ -424,7 +424,7 @@ I'll have the chicken instead of the fish. 我还是吃鸡肉吧，不吃鱼肉�
 It's to late now,I'm about to fly to New York. 现在太晚了，我马上要飞纽约了.  
 
 
-### 18.
+### 18.  
 
 Wishing you every success。祝你马到成功。   
 Are you free Tomorrow?/Are you availiable tomorrow?/Do you have time tomorrow?   你明天有空吗？    
@@ -432,4 +432,10 @@ I'm about to go into a meeting.  我马上有个会要开
 
 No, I’m afraid not. Can we sit over there? 没有预约，我能坐在那边么？  
 There’s a table free by the window. 那边靠近窗子有个空闲的桌子  
+
+### 19.  
+
+I spotted your boyfriend at the cafe yesterday. 昨天我在咖啡馆碰到你男朋友了.   
+I heard that you are moving to another city.   我听说你要搬到另外一座城市了.  
+
 
