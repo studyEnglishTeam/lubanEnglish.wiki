@@ -431,7 +431,9 @@ Are you free Tomorrow?/Are you availiable tomorrow?/Do you have time tomorrow?  
 I'm about to go into a meeting.  我马上有个会要开    
 
 No, I’m afraid not. Can we sit over there? 没有预约，我能坐在那边么？  
-There’s a table free by the window. 那边靠近窗子有个空闲的桌子  
+There’s a table free by the window. 那边靠近窗子有个空闲的桌子   
+That table has been reserved. 那个桌子被占用了   
+How about this one, sir?  这个怎么样。    
 
 ### 19.  
 
@@ -441,3 +443,7 @@ I heard that you are moving to another city.   我听说你要搬到另外一座
 When push comes to shove, we often discover that we are much stronger than we think.当压力来临时，你会发现你比你想象的还要强大。
 
 Find your passion。找到自己的激情。
+
+### 20. 
+ Fine. We’ll sit here. 好的 我们就坐这里吧   
+ Would you like some drinks? 你需要一些喝的么？   
