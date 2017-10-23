@@ -447,3 +447,7 @@ Find your passion。找到自己的激情。
 ### 20. 
  Fine. We’ll sit here. 好的 我们就坐这里吧   
  Would you like some drinks? 你需要一些喝的么？   
+
+### 23.
+  I don’t know anything about drinks. 我不知道喝些什么。 
+   I’ll drink whatever you order for me 你喝啥我就喝啥。  
