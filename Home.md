@@ -454,14 +454,26 @@ Find your passion。找到自己的激情。
   I don’t know anything about drinks. 我不知道喝些什么。   
   I’ll drink whatever you order for me 你喝啥我就喝啥。    
   Take your time.  慢慢来.   
-  类似的短语有：no hurry / no need to hurry / no rush /no need to rush.   
+  类似的短语有：no hurry / no need to hurry / no rush /no need to rush.  
+
+I’m chinese and we are taught to be humble，which includes not to brag about ourselves。我是中国人，我们受的教育是谦卑，其中不包括自我吹嘘。
+
+I’m always amilings when I’m in public。我总是在公共场合微笑。 
 
 ### 24.  
 Let's take a break  咱们休息一会儿吧。   
 类似的短语还有：Let's take a rest / Let's break for a while.  
 We've been discussing the project for two hours. Let's take a break.   这个计划我们已经讨论了两个小时了，咱们休息一会儿吧。 
 
+I take care of my body. I exercise regularly. I eat homemade food.我会照顾好我自己，我会定期锻炼，我会在家做饭。
+
+
+So, if you love yourself, be hard on yourself.所以如果你爱自己，那就对自己狠一点吧。
 ### 25.  
 Don‘t let anyone stand in your way of your goals.  不要让任何人阻挡你实现你的目标.    
 A:My Mom said it was difficult.  我妈说那件事情很难.   
 B:Don‘t let anyone stand in your way of your goals.  不要让任何人阻挡你实现你的目标.   
+
+Try to be patient to the people around you. Try to get to know them. Try to stand in their shoes.多给身边的人一些耐心吧，去了解他们，去站在他们的角度想问题。
+
+What do you like about yourself？你最喜欢你自己哪一点？
