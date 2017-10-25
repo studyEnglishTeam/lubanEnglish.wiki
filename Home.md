@@ -446,7 +446,9 @@ Find your passion。找到自己的激情。
 
 ### 20. 
  Fine. We’ll sit here. 好的 我们就坐这里吧   
- Would you like some drinks? 你需要一些喝的么？   
+ Would you like some drinks? 你需要一些喝的么？  
+ As a lover of Apple Product.. 作为一名果粉...    
+ As a lover of Apple Product, I'm gonna buy that even it's expensive.  作为一名果粉，再贵也要买 
 
 ### 23.
   I don’t know anything about drinks. 我不知道喝些什么。 
