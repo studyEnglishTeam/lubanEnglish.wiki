@@ -445,11 +445,23 @@ When push comes to shove, we often discover that we are much stronger than we th
 Find your passion。找到自己的激情。
 
 ### 20. 
- Fine. We’ll sit here. 好的 我们就坐这里吧   
- Would you like some drinks? 你需要一些喝的么？  
+ Fine. We’ll sit here. 好的 我们就坐这里吧     
+ Would you like some drinks? 你需要一些喝的么？   
  As a lover of Apple Product.. 作为一名果粉...    
- As a lover of Apple Product, I'm gonna buy that even it's expensive.  作为一名果粉，再贵也要买 
+ As a lover of Apple Product, I'm gonna buy that even it's expensive.  作为一名果粉，再贵也要买  
 
 ### 23.
   I don’t know anything about drinks. 我不知道喝些什么。 
-   I’ll drink whatever you order for me 你喝啥我就喝啥。  
+  I’ll drink whatever you order for me 你喝啥我就喝啥。 
+  Take your time.  慢慢来.   
+  类似的短语有：no hurry / no need to hurry / no rush /no need to rush.   
+
+### 24.  
+Let's take a break  咱们休息一会儿吧。   
+类似的短语还有：Let's take a rest / Let's break for a while.
+We've been discussing the project for two hours. Let's take a break.   这个计划我们已经讨论了两个小时了，咱们休息一会儿吧。
+
+### 25.  
+Don‘t let anyone stand in your way of your goals.  不要让任何人阻挡你实现你的目标.   
+A:My Mom said it was difficult.  我妈说那件事情很难.
+B:Don‘t let anyone stand in your way of your goals.  不要让任何人阻挡你实现你的目标. 
