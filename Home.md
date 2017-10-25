@@ -477,3 +477,6 @@ B:Don‘t let anyone stand in your way of your goals.  不要让任何人阻挡�
 Try to be patient to the people around you. Try to get to know them. Try to stand in their shoes.多给身边的人一些耐心吧，去了解他们，去站在他们的角度想问题。
 
 What do you like about yourself？你最喜欢你自己哪一点？
+
+Give us a bottle of red wine and a bottle of white wine 请给我一杯红酒和一杯白酒。  
+Why did you order two bottles?  为什么要两瓶呢。  
