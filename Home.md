@@ -480,3 +480,7 @@ What do you like about yourself？你最喜欢你自己哪一点？
 
 Give us a bottle of red wine and a bottle of white wine 请给我一杯红酒和一杯白酒。  
 Why did you order two bottles?  为什么要两瓶呢。  
+
+### 26.  
+Your happiness is my greatest happiness 你的开心是我最大的幸福.   
+I've been meeting to watch that movie for a while 我早就想看那部电影了.   
