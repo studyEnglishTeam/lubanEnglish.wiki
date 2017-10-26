@@ -484,3 +484,5 @@ Why did you order two bottles?  为什么要两瓶呢。
 ### 26.  
 Your happiness is my greatest happiness 你的开心是我最大的幸福.   
 I've been meeting to watch that movie for a while 我早就想看那部电影了.   
+I know that you neave eat steaks or pork 我知道你从来不吃牛排、猪肉  
+so I ordered the white wine for you  所以我为你点了白酒
