@@ -491,7 +491,7 @@ so I ordered the white wine for you  所以我为你点了白酒
 We r un into storm on our way home. 回家路上我们碰上了暴风雨.  
 Your flight is delayed.  你的航班延误了.  
 ### 30.  
-Leave it to me.  把在我身上.   
+Leave it to me.  包在我身上.   
 类似的口语：
 I'll take care of it / I'll handle it  我会处理的.  
 I can't get the project done before deadline.  截止日期前，我完不成这个项目.  
