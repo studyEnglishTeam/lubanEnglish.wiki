@@ -496,5 +496,5 @@ Leave it to me.  把在我身上.
 I'll take care of it / I'll handle it  我会处理的.  
 I can't get the project done before deadline.  截止日期前，我完不成这个项目.  
 
-The red wine is for myself ,I love steak  红酒是给我的，我喜欢牛排。
-I see. Do we help ourselves?  我明白了 我们是自己弄么。 
+The red wine is for myself ,I love steak  红酒是给我的，我喜欢牛排。     
+I see. Do we help ourselves?  我明白了 我们是自己弄么。   
