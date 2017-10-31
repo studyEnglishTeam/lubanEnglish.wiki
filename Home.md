@@ -490,6 +490,7 @@ so I ordered the white wine for you  所以我为你点了白酒
 ### 27.  
 We r un into storm on our way home. 回家路上我们碰上了暴风雨.  
 Your flight is delayed.  你的航班延误了.  
+
 ### 30.  
 Leave it to me.  包在我身上.   
 类似的口语：
@@ -498,3 +499,8 @@ I can't get the project done before deadline.  截止日期前，我完不成这
 
 The red wine is for myself ,I love steak  红酒是给我的，我喜欢牛排。     
 I see. Do we help ourselves?  我明白了 我们是自己弄么。   
+
+### 31.  
+The weather is beyond my control 天气怎么样，我又控制不了。  
+eg: You said you would like to take me out Sunday. 你说过周日带我出去玩的.   
+It's raining now,the weather is beyond my control 天气怎么样，我又控制不了。 
