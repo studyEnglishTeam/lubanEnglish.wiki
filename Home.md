@@ -504,3 +504,8 @@ I see. Do we help ourselves?  我明白了 我们是自己弄么。
 The weather is beyond my control 天气怎么样，我又控制不了。  
 eg: You said you would like to take me out Sunday. 你说过周日带我出去玩的.   
 It's raining now,the weather is beyond my control 天气怎么样，我又控制不了。 
+
+## 
+### 1
+  it’s self-service here.    是的这里是自助的
+I hope they have good shrimp or crab here 我希望这有更多的虾或者螃蟹。
