@@ -516,3 +516,6 @@ Can I help you? 我能为你效劳吗？
 I didn't catch your name.  我没听清你的名字。   
 Sorry,I didn't catch your name, what's your name again? 抱歉，我没有听清你的名字，你叫什么来着？      
 My name is Tiaotiao Ma.   我叫马跳跳.
+
+I've been told you might have a vacant room.   听说您有空房间。
+Yes, I have a spare room. 是的，我有一间空房。   
