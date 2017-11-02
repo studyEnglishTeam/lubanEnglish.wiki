@@ -505,7 +505,14 @@ The weather is beyond my control 天气怎么样，我又控制不了。
 eg: You said you would like to take me out Sunday. 你说过周日带我出去玩的.   
 It's raining now,the weather is beyond my control 天气怎么样，我又控制不了。 
 
-## 
-### 1
+## Nov.
+### 1.
   it’s self-service here.    是的这里是自助的
-I hope they have good shrimp or crab here 我希望这有更多的虾或者螃蟹。
+I hope they have good shrimp or crab here 我希望这有更多的虾或者螃蟹。  
+Can I help you? 我能为你效劳吗？  
+类似的还有：May I help you? / Do you need some help? / What can I do for you? / Is there anything I can do for you?   
+
+### 2.
+I didn't catch your name.  我没听清你的名字。   
+Sorry,I didn't catch your name, what's your name again? 抱歉，我没有听清你的名字，你叫什么来着？      
+My name is Tiaotiao Ma.   我叫马跳跳.
