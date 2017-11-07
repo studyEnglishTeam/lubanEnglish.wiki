@@ -519,3 +519,7 @@ My name is Tiaotiao Ma.   我叫马跳跳.
 
 I've been told you might have a vacant room.   听说您有空房间。
 Yes, I have a spare room. 是的，我有一间空房。   
+
+### 3.  
+
+### 6.
