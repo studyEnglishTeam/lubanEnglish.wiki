@@ -350,6 +350,7 @@ What can you tell me about this one? 你能给我介绍一下这个吗?
 Sir, I would like to recommend this car, It is on sale. 先生，我推荐你这辆车，现在促销活动.   
 What can you tell me about this one 那你给我介绍下吧.   
 
+# 2017Q4
 ## October. 
 ### 9.  
 
