@@ -524,4 +524,7 @@ Yes, I have a spare room. 是的，我有一间空房。
 Excuse me. Can you tell me the correct time? 打扰一下 你能告诉我准确时间吗？
 
 I’m anxious to know what your decision is. 我很想知道你的决定。
+
+for what in you life do you feel most grateful 在你的人生中最感激的是什么。  
+what do you value most in a friendship  在友谊中最有价值的是什么。  
 ### .
