@@ -522,5 +522,6 @@ Yes, I have a spare room. 是的，我有一间空房。
 
 ### 7.  
 Excuse me. Can you tell me the correct time? 打扰一下 你能告诉我准确时间吗？
+
 I’m anxious to know what your decision is. 我很想知道你的决定。
 ### .
