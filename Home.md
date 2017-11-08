@@ -528,4 +528,6 @@ I’m anxious to know what your decision is. 我很想知道你的决定。
 
 for what in you life do you feel most grateful 在你的人生中最感激的是什么。  
 what do you value most in a friendship  在友谊中最有价值的是什么。  
-### .
+### 8.
+ 　I wonder if you have time this evening? 我想知道您今晚是否有空?  
+   Would you be interested in dinner with me ?今晚能请您吃个饭吗?   
