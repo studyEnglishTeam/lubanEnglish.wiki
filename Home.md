@@ -516,7 +516,7 @@ Can I help you? 我能为你效劳吗？
 ### 2.
 I didn't catch your name.  我没听清你的名字。   
 Sorry,I didn't catch your name, what's your name again? 抱歉，我没有听清你的名字，你叫什么来着？      
-My name is Tiaotiao Ma.   我叫马跳跳.
+My name is Tiaotiao Ma.   我叫马跳跳.w hen
 
 I've been told you might have a vacant room.   听说您有空房间。
 Yes, I have a spare room. 是的，我有一间空房。   
@@ -526,8 +526,19 @@ Excuse me. Can you tell me the correct time? 打扰一下 你能告诉我准确�
 
 I’m anxious to know what your decision is. 我很想知道你的决定。
 
-for what in you life do you feel most grateful 在你的人生中最感激的是什么。  
+for what in you life do you feel most grateful 在生中最感激的是什么。  
 what do you value most in a friendship  在友谊中最有价值的是什么。  
+
+I was walking in the street when I saw a boy in front of me slip down。
+我正在街上走，正好看到一个男孩摔倒了。
+
+I worked so hard that with my camere。
+我迫不及待带着相机出去拍照。
+
 ### 8.
  　I wonder if you have time this evening? 我想知道您今晚是否有空?  
    Would you be interested in dinner with me ?今晚能请您吃个饭吗?   
+
+I came up with a good idea。我突然想到一个好主意。
+
+Then came the big day。重要的一天到了
