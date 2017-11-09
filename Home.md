@@ -542,3 +542,7 @@ I worked so hard that with my camere。
 I came up with a good idea。我突然想到一个好主意。
 
 Then came the big day。重要的一天到了
+
+### 9.
+ It's too hot. I'm not sure I can walk any more. 太热了 我恐怕是走不了了。 
+ I want to go to Monkey Island and look at the monkeys. 我想去猴岛看猴子。  
