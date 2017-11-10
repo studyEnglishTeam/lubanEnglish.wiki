@@ -540,9 +540,16 @@ I worked so hard that with my camere。
    Would you be interested in dinner with me ?今晚能请您吃个饭吗?   
 
 I came up with a good idea。我突然想到一个好主意。
-
 Then came the big day。重要的一天到了
 
+would have none of 拒绝考虑   
+I spend all my time looking after my baby,I'm so tired.我所有的时间都用来照顾孩子，我太累了    
+Why don't you ask your husband to help you with it?你为什么不让你丈夫帮你?  
+I've tried it, but he would have none of it. 我试过了，但他拒绝了。
+
+
 ### 9.
- It's too hot. I'm not sure I can walk any more. 太热了 我恐怕是走不了了。 
- I want to go to Monkey Island and look at the monkeys. 我想去猴岛看猴子。  
+ It's too hot. I'm not sure I can walk any more. 太热了 我恐怕是走不了了。  
+ I want to go to Monkey Island and look at the monkeys. 我想去猴岛看猴子。    
+Everything is going to work out just fine.  一切都会好起来。   
+I'm seeing Tiaotiao Ma. she is my girlfrinend.  我和马跳跳正在交往，她是我的女朋友.   
