@@ -535,6 +535,10 @@ I was walking in the street when I saw a boy in front of me slip down。
 I worked so hard that with my camere。
 我迫不及待带着相机出去拍照。
 
+By the way 顺便说一下，忘了告诉你   
+Will you go to the metting today?今天的会你去吗？  
+I'll be there,by the way,do you know what happened yesterday afternoon. 去的，对了，你知道昨天下午发生了什么事情吗？
+
 ### 8.
  　I wonder if you have time this evening? 我想知道您今晚是否有空?  
    Would you be interested in dinner with me ?今晚能请您吃个饭吗?   
