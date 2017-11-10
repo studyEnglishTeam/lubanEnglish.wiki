@@ -557,3 +557,12 @@ I've tried it, but he would have none of it. 我试过了，但他拒绝了。
  I want to go to Monkey Island and look at the monkeys. 我想去猴岛看猴子。    
 Everything is going to work out just fine.  一切都会好起来。   
 I'm seeing Tiaotiao Ma. she is my girlfrinend.  我和马跳跳正在交往，她是我的女朋友.   
+
+I love the living room，it’s huge and filled with sunshine。我喜欢客厅，比较大，而且充满阳光。
+
+Have you brushed the teeth？你刷牙了嘛？
+### 10.
+
+Remember take your bag。记得带上你的包。
+
+What is the plan for the New year？你有什么新年计划吗？
