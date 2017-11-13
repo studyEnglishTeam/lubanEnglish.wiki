@@ -566,3 +566,8 @@ Have you brushed the teeth？你刷牙了嘛？
 Remember take your bag。记得带上你的包。
 
 What is the plan for the New year？你有什么新年计划吗？
+
+### 13.
+I finished taking off my make-up。我已经卸完妆啦。
+
+Please give me drink of water。请给我点水喝。
