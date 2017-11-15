@@ -574,4 +574,8 @@ Please give me drink of water。请给我点水喝。
 
 ###14
 
-<font color=#0099ff size=12 face="黑体"> 太可怕了，我们居然三天没有写英语，这个习惯还能坚持多久？警醒一下！！！！</font>
+ #**太可怕了，我们居然三天没有写英语，这个好习惯还能坚持多久？警醒一下！！！**
+
+###15 
+   What? They have a monkey island here? Really? 什么 这里还有个猴子岛？真的么？
+   This is an excellent zoo. They have all kinds of monkeys here. 这是一个优秀的动物园 这里有各种各样的猴子
