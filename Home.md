@@ -571,3 +571,7 @@ What is the plan for the New year？你有什么新年计划吗？
 I finished taking off my make-up。我已经卸完妆啦。
 
 Please give me drink of water。请给我点水喝。
+
+###14
+
+#太可怕了我们居然三天没有写英语，这个习惯还能坚持多久？惊醒一下！！！！
