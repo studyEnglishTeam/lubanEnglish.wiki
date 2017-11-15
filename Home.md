@@ -574,4 +574,4 @@ Please give me drink of water。请给我点水喝。
 
 ###14
 
-<font color=#0099ff size=12 face="黑体"> 太可怕了我们居然三天没有写英语，这个习惯还能坚持多久？惊醒一下！！！！</font>
+<font color=#0099ff size=12 face="黑体"> 太可怕了，我们居然三天没有写英语，这个习惯还能坚持多久？警醒一下！！！！</font>
