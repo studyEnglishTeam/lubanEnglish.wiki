@@ -579,3 +579,6 @@ Please give me drink of water。请给我点水喝。
 ###15 
    What? They have a monkey island here? Really? 什么 这里还有个猴子岛？真的么？   
    This is an excellent zoo. They have all kinds of monkeys here. 这是一个优秀的动物园 这里有各种各样的猴子
+###16
+  I love monkeys. That's why I started going out with you. 我喜欢猴子，这就是我为啥要跟你出来的原因。 
+  You're very funny today. 你今天真的很有趣。 
