@@ -561,7 +561,7 @@ I'm seeing Tiaotiao Ma. she is my girlfrinend.  我和马跳跳正在交往，�
 I love the living room，it’s huge and filled with sunshine。我喜欢客厅，比较大，而且充满阳光。
 
 Have you brushed the teeth？你刷牙了嘛？
-### 10.
+### 10.  
 
 Remember take your bag。记得带上你的包。
 
@@ -571,7 +571,7 @@ fall for it 上当 相信了骗局.
 I'can't believe I fell for his lies.真不敢相信，我竟然着了他的道. 
 All right,relax,You'll know better next time.  好啦，别生气啦，下次你就知道了. 
 
-### 13.
+### 13.  
 I finished taking off my make-up。我已经卸完妆啦。
 
 Please give me drink of water。请给我点水喝。
@@ -579,25 +579,30 @@ Please give me drink of water。请给我点水喝。
 I'm not letting you go! 我是不会放你走的/我是不会撒手的.   
 Save it, I'm not letting you go! 死心吧，我是不会和你分手的！ 
 
-### 14.
+### 14.   
 
 You need to pull yourself togother! 你要振作起来!  
 I don't think I can make it this time.  我想这次我应该撑不下去了.   
 You need to pull yourself togother! 你要振作起来! 
 
-### 15.
+### 15.   
    What? They have a monkey island here? Really? 什么 这里还有个猴子岛？真的么？   
    This is an excellent zoo. They have all kinds of monkeys here. 这是一个优秀的动物园 这里有各种各样的猴子 
 Hold still,You have a bee on your back.  别动，你的背上有只蜜蜂.   
 You jokes are not funny, stop being so immature.  你这个玩笑开的有点过了，别这么幼稚了.  
 
-### 16.
+### 16.  
   I love monkeys. That's why I started going out with you. 我喜欢猴子，这就是我为啥要跟你出来的原因。  
   You're very funny today. 你今天真的很有趣。     
   That's not funny. It's dangerous！ 这可不好玩，很危险的！ 
   I totally messed it up,I am so sorry. 抱歉，我把这事儿搞砸了。  
 
-### 17.
+### 17.  
 up to 从事于，多达，不多于，不迟于,由...决定;  
 I can take up to four people in my car. 我的车最多坐四个人.   
 It's up to you 由你决定.   
+
+### 20.  
+under one's very eyes.  亲眼所见。   
+How do you konw it so clearly?  你怎么知道的那么清楚？  
+I was walking alone the road that day. So it happened under my very eyes.  那天我，正好在街上，所以碰巧都看见了.   
