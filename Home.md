@@ -581,11 +581,17 @@ Save it, I'm not letting you go! 死心吧，我是不会和你分手的！
 
 ###14.
 
- #**太可怕了，我们居然三天没有写英语，这个好习惯还能坚持多久？警醒一下！！！**
+You need to pull yourself togother! 你要振作起来!  
+I don't think I can make it this time.  我想这次我应该撑不下去了.   
+You need to pull yourself togother! 你要振作起来! 
 
 ###15.
    What? They have a monkey island here? Really? 什么 这里还有个猴子岛？真的么？   
-   This is an excellent zoo. They have all kinds of monkeys here. 这是一个优秀的动物园 这里有各种各样的猴子
+   This is an excellent zoo. They have all kinds of monkeys here. 这是一个优秀的动物园 这里有各种各样的猴子 
+Hold still,You have a bee on your back.  别动，你的背上有只蜜蜂.   
+You jokes are not funny, stop being so immature.  你这个玩笑开的有点过了，别这么幼稚了.  
+
 ###16.
   I love monkeys. That's why I started going out with you. 我喜欢猴子，这就是我为啥要跟你出来的原因。 
-  You're very funny today. 你今天真的很有趣。 
+  You're very funny today. 你今天真的很有趣。   
+  That's not funny. It's dangerous！ 这可不好玩，很危险的！  
