@@ -592,9 +592,10 @@ Hold still,You have a bee on your back.  别动，你的背上有只蜜蜂.
 You jokes are not funny, stop being so immature.  你这个玩笑开的有点过了，别这么幼稚了.  
 
 ### 16.
-  I love monkeys. That's why I started going out with you. 我喜欢猴子，这就是我为啥要跟你出来的原因。 
-  You're very funny today. 你今天真的很有趣。   
-  That's not funny. It's dangerous！ 这可不好玩，很危险的！  
+  I love monkeys. That's why I started going out with you. 我喜欢猴子，这就是我为啥要跟你出来的原因。  
+  You're very funny today. 你今天真的很有趣。     
+  That's not funny. It's dangerous！ 这可不好玩，很危险的！ 
+  I totally messed it up,I am so sorry. 抱歉，我把这事儿搞砸了。  
 
 ### 17.
 up to 从事于，多达，不多于，不迟于,由...决定;  
