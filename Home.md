@@ -585,23 +585,36 @@ You need to pull yourself togother! 你要振作起来!
 I don't think I can make it this time.  我想这次我应该撑不下去了.   
 You need to pull yourself togother! 你要振作起来! 
 
+If you are not busy tonight，would you like to go out with me？如果你今天晚上不是很忙的话，愿意和我一起出去吗？
+
+I need to get back in shape。我要减回到之前的身材。
+
 ### 15.   
    What? They have a monkey island here? Really? 什么 这里还有个猴子岛？真的么？   
    This is an excellent zoo. They have all kinds of monkeys here. 这是一个优秀的动物园 这里有各种各样的猴子 
 Hold still,You have a bee on your back.  别动，你的背上有只蜜蜂.   
 You jokes are not funny, stop being so immature.  你这个玩笑开的有点过了，别这么幼稚了.  
 
+
+
 ### 16.  
   I love monkeys. That's why I started going out with you. 我喜欢猴子，这就是我为啥要跟你出来的原因。  
   You're very funny today. 你今天真的很有趣。     
   That's not funny. It's dangerous！ 这可不好玩，很危险的！ 
-  I totally messed it up,I am so sorry. 抱歉，我把这事儿搞砸了。  
+  I totally messed it up,I am so sorry. 抱歉，我把这事儿搞砸了。 
+
+You look sick，how are you feeling？你看起来不太舒服，你感觉怎么样？
+
+I am a little under the weather。我有点不太舒服。 
 
 ### 17.  
 up to 从事于，多达，不多于，不迟于,由...决定;  
 I can take up to four people in my car. 我的车最多坐四个人.   
 It's up to you 由你决定.   
 
+I think life is geting more and more upset。我觉得生活越来越烦恼了。
+
+I don’t know what to do and I don’t know what to say。我不知道该做什么也不知道该说什么。
 ### 20.  
 under one's very eyes.  亲眼所见。   
 How do you konw it so clearly?  你怎么知道的那么清楚？  
