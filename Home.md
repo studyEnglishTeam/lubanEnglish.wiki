@@ -565,20 +565,27 @@ Have you brushed the teeth？你刷牙了嘛？
 
 Remember take your bag。记得带上你的包。
 
-What is the plan for the New year？你有什么新年计划吗？
+What is the plan for the New year？你有什么新年计划吗？  
+I'can't believe I fell for his lies.真不敢相信，我竟然着了他的道.   
+fall for it 上当 相信了骗局.  
+I'can't believe I fell for his lies.真不敢相信，我竟然着了他的道. 
+All right,relax,You'll know better next time.  好啦，别生气啦，下次你就知道了. 
 
 ### 13.
 I finished taking off my make-up。我已经卸完妆啦。
 
 Please give me drink of water。请给我点水喝。
 
-###14
+I'm not letting you go! 我是不会放你走的/我是不会撒手的.   
+Save it, I'm not letting you go! 死心吧，我是不会和你分手的！ 
+
+###14.
 
  #**太可怕了，我们居然三天没有写英语，这个好习惯还能坚持多久？警醒一下！！！**
 
-###15 
+###15.
    What? They have a monkey island here? Really? 什么 这里还有个猴子岛？真的么？   
    This is an excellent zoo. They have all kinds of monkeys here. 这是一个优秀的动物园 这里有各种各样的猴子
-###16
+###16.
   I love monkeys. That's why I started going out with you. 我喜欢猴子，这就是我为啥要跟你出来的原因。 
   You're very funny today. 你今天真的很有趣。 
