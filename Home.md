@@ -619,3 +619,7 @@ I don’t know what to do and I don’t know what to say。我不知道该做什
 under one's very eyes.  亲眼所见。   
 How do you konw it so clearly?  你怎么知道的那么清楚？  
 I was walking alone the road that day. So it happened under my very eyes.  那天我，正好在街上，所以碰巧都看见了.   
+
+I don’t know what I should do。我不知道我应该怎么做。
+
+One of my favorite empathy resources is Nonviolent Communication。我最喜欢的题材资源是 非暴力沟通
