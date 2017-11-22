@@ -623,3 +623,7 @@ I was walking alone the road that day. So it happened under my very eyes.  那�
 I don’t know what I should do。我不知道我应该怎么做。
 
 One of my favorite empathy resources is Nonviolent Communication。我最喜欢的题材资源是 非暴力沟通
+
+### 22. 
+
+I think we would better let it beetter。我想我们还是算了吧
