@@ -644,5 +644,20 @@ I'm with you on this one. 你说的这一点我同意.
 John is way too sensitive about this. 约翰对这件事情太明感了。     
 I'm with you on this one.你说的这一点我同意.  
 
+### 23. 
+weight one's word 字斟句酌    
+I'm just weight my words. I don't want to hurt his feeling.   我只是字斟句酌，我不想让他伤心。    
+On any given day.   任意一天。  
+
+### 24. 
+Can I get a discount? 能打个折吗?  
+I relly like the dress, Can I get a discount? 我真的很喜欢这个裙子，能打个折吗?    
+If you buy one more dress, I can give you a 20% discount.  您要是再多买一条，我可以给你打八折.  
+
+### 27.  
+Here wo go again  你怎么又来了！/怎么又提这件事儿?   
+John, how can I turn it on ? 约翰，怎么打开这个？  
+Here wo go again...that's the third time today!  又来了，今天我已经给你说了3次了。
+
 
 
