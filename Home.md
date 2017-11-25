@@ -626,12 +626,23 @@ One of my favorite empathy resources is Nonviolent Communication。我最喜欢�
 
 ### 21. 
 
-I think we would better let it beetter。我想我们还是算了吧
+I think we would better let it beetter。我想我们还是算了吧   
 
-Find your passion。找到你的激情。
+Find your passion。找到你的激情。  
+
+way too 这也太...是在太...    
+There are way too many cars now.  现在汽车太多了吧。   
+Year，I take the subway to work once in a while.  是啊，我时不时坐地铁上班.    
 
 ### 22. 
 
-Think about what really you love to do，there maybe many things。想清楚你真的喜欢做什么， 可能有很多种。
+Think about what really you love to do，there maybe many things。想清楚你真的喜欢做什么， 可能有很多种。 
 
-If you can dream it，you can do it。梦想还是要有的，万一实现了呢
+If you can dream it，you can do it。梦想还是要有的，万一实现了呢   
+
+I'm with you on this one. 你说的这一点我同意.    
+John is way too sensitive about this. 约翰对这件事情太明感了。     
+I'm with you on this one.你说的这一点我同意.  
+
+
+
