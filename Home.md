@@ -659,5 +659,9 @@ Here wo go again  你怎么又来了！/怎么又提这件事儿?
 John, how can I turn it on ? 约翰，怎么打开这个？  
 Here wo go again...that's the third time today!  又来了，今天我已经给你说了3次了。
 
+How we respond to them，thouth，is up to us。我们怎么应对它取决于我们自己。
+
+
+
 
 
