@@ -661,6 +661,7 @@ Here wo go again...that's the third time today!  又来了，今天我已经给�
 
 How we respond to them，thouth，is up to us。我们怎么应对它取决于我们自己。
 
+Do you have plans for the morning。你今天早上有什么安排吗？
 
 
 
