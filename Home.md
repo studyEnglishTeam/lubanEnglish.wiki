@@ -664,5 +664,14 @@ How we respond to them，thouth，is up to us。我们怎么应对它取决于�
 Do you have plans for the morning。你今天早上有什么安排吗？
 
 
+### 28. 
+Do you have any plans for tonight？你今晚有什么安排吗？
 
+I am new here，you have better ask the policeman there。我刚回来没多久，你最好问问那边的警察。
+
+### 29. 
+
+Please tell me some intresting places for the city。请告诉我这个城市好玩的地方。
+
+When are you going on vacation。你什么时候开始度假。
 
