@@ -675,3 +675,6 @@ Please tell me some intresting places for the city。请告诉我这个城市好
 
 When are you going on vacation。你什么时候开始度假。
 
+As for me, I've always loved boars and rhinos. 至于我呢，我一直很爱野猪和犀牛  
+
+I like their smell. Maybe that's why I chose you.我喜欢他们的味道，也许这就是我选你的原因
