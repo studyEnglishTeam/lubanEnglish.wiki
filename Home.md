@@ -669,6 +669,9 @@ Do you have any plans for tonight？你今晚有什么安排吗？
 
 I am new here，you have better ask the policeman there。我刚回来没多久，你最好问问那边的警察。
 
+Walk on air  飘飘然  
+He is walk on air this week. 这周他有点飘飘然了。   
+
 ### 29. 
 
 Please tell me some intresting places for the city。请告诉我这个城市好玩的地方。
@@ -678,3 +681,11 @@ When are you going on vacation。你什么时候开始度假。
 As for me, I've always loved boars and rhinos. 至于我呢，我一直很爱野猪和犀牛  
 
 I like their smell. Maybe that's why I chose you.我喜欢他们的味道，也许这就是我选你的原因
+
+I was wondering if I can borrow your car!  我在想，可不可以借一下你的车用用? 
+Sorry,buddy,we're gonna take a road trip tomorrow.   不行的，大兄弟，明天我们出去自驾游呢。    
+
+### 30. 
+No kidding  确实如此，真是这样！   
+How's it? isn't it can awesome movie?  怎么样 ，这部电影是不是超级棒？   
+No kidding!  This is the best movie that I've ever seen this year.   确实如此，这部是我今年看过的最好看的一部电影。
