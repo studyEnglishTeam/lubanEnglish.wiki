@@ -689,3 +689,9 @@ Sorry,buddy,we're gonna take a road trip tomorrow.   不行的，大兄弟，明
 No kidding  确实如此，真是这样！   
 How's it? isn't it can awesome movie?  怎么样 ，这部电影是不是超级棒？   
 No kidding!  This is the best movie that I've ever seen this year.   确实如此，这部是我今年看过的最好看的一部电影。
+
+They are now living in the relative comfort。他们现在过着舒适的生活。
+
+I prefer tee to coffee。我更喜欢茶而不是咖啡。
+
+Which one do you prefer，an apple or an orange？你更喜欢橘子还是苹果。
