@@ -696,8 +696,8 @@ I prefer tee to coffee。我更喜欢茶而不是咖啡。
 
 Which one do you prefer，an apple or an orange？你更喜欢橘子还是苹果。
 
-##12
-  ###1.
+## 12
+  ### 1.
     I wish we could get some good iced coffee somewhere.我希望我们可以从哪弄些不错的冰咖啡   
 
 　　Wouldn't it be great if zoos had Starbucks in them?如果动物园有星巴克 咖啡店，不是很棒吗   
