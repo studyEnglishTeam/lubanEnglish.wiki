@@ -700,3 +700,9 @@ Which one do you prefer，an apple or an orange？你更喜欢橘子还是苹果
   ### 1.
 I wish we could get some good iced coffee somewhere.我希望我们可以从哪弄些不错的冰咖啡   
 Wouldn't it be great if zoos had Starbucks in them?如果动物园有星巴克 咖啡店，不是很棒吗   
+
+ ### 4.
+
+Every man has got a breaking point。每个人的忍耐都是有限度的
+
+Bravery is by far the kindeat word of stupidty ，don’t you think？勇敢是愚蠢最好的替代词，你不这么认为吗
