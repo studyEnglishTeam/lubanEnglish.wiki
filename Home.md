@@ -699,7 +699,8 @@ Which one do you prefer，an apple or an orange？你更喜欢橘子还是苹果
 ## 12
   ### 1.
 I wish we could get some good iced coffee somewhere.我希望我们可以从哪弄些不错的冰咖啡   
-Wouldn't it be great if zoos had Starbucks in them?如果动物园有星巴克 咖啡店，不是很棒吗   
+Wouldn't it be great if zoos had Starbucks in them?如果动物园有星巴克 咖啡店，不是很棒吗 
+We are running low on fuel. 我们的油不多了  
 
  ### 4.
 
