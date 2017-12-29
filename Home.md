@@ -719,10 +719,17 @@ When shall we eat？我们什么时候开始吃饭？
 Let‘s drink for our future。让我们为前途干杯。
 
  ### 19.
-
 I think that’s not reasonable。我认为那是没有道理的。
 
 What do you think of this apartment。你认为这个公寓怎么样？
 
+ ### 20.
+
+Some things may lose a lot better than they can get。有的时候失去比得到要好很多。
+
+I am afraid of an emotional effort。我害怕一段感情的付出。
 
 
+### 29.
+
+I just don‘t want to start a relationship because I fear the end。我不想开始一段感情只是害怕..
