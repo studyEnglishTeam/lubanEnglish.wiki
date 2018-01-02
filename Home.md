@@ -733,3 +733,11 @@ I am afraid of an emotional effort。我害怕一段感情的付出。
 ### 29.
 
 I just don‘t want to start a relationship because I fear the end。我不想开始一段感情只是害怕..
+
+## Jan.
+
+### 02.
+
+Nobody makes me do anything I don’t want to.没有人能强迫我做我不想做的事。
+
+Failure does’t imply you have wasted time and life。失败并不意味着你浪费了时间和生命。
