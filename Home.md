@@ -741,3 +741,10 @@ I just don‘t want to start a relationship because I fear the end。我不想�
 Nobody makes me do anything I don’t want to.没有人能强迫我做我不想做的事。
 
 Failure does’t imply you have wasted time and life。失败并不意味着你浪费了时间和生命。
+
+### 03.
+Is the only one of me still sticking to it。只有我一个人还在坚持吗？
+
+If one day I‘ll go，too？如果有一天我也走了呢？
+
+I hope to have a good farewell before you go。希望在走之前有一次好好的告别。
