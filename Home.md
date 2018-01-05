@@ -747,4 +747,12 @@ Is the only one of me still sticking to it。只有我一个人还在坚持吗�
 
 If one day I‘ll go，too？如果有一天我也走了呢？
 
+### 04.
+
 I hope to have a good farewell before you go。希望在走之前有一次好好的告别。
+
+### 05.
+
+You say you don’t write English，can’t you stick to it？你说你们都不写英语，就不能坚持一下吗？
+
+Details see the character。细节见人品。
