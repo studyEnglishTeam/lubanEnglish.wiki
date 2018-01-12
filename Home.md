@@ -756,3 +756,38 @@ I hope to have a good farewell before you go。希望在走之前有一次好好
 You say you don’t write English，can’t you stick to it？你说你们都不写英语，就不能坚持一下吗？
 
 Details see the character。细节见人品。
+
+### 08.
+
+If you would think of me inadvertently。如果你会不经意想起我。
+
+I want to learn the guitar of a sudden this song in next week 。我要学会忽然之间这首歌的吉他谱。
+
+### 09.
+
+The best way to achieve a goal is to devote 100% of your time and energy to it.
+
+达到目标的最好的办法就是投入自己百分之百的时间和精力去完成它。
+
+If you weren’t my friend，there’d be a hole in my life。如果没有你这个朋友，我的生活会若有所失。
+
+### 10.
+
+ Just make sure, you know, you appreciate those who..
+
+ 你要记住，一定要珍惜那些还在你身边的亲朋好友。
+
+This is who I am，nobody says you have to like it。我就是我，没人说一定要你喜欢。
+
+### 11.
+
+You can’t change the past。你没办法改变过去。
+
+Get busy liveing or get busy dieing。要么忙于活着要么忙于死去。
+
+
+### 12.
+
+I wish I could be more like you。我要像你一样就好了。
+
+All life is a game of luck。生活本来就全靠运气。
