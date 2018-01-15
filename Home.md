@@ -827,3 +827,5 @@ Hold it there,are you serious? You really are moving out? 等等，你是认真�
 Can I have a word with you? 能借一步说话吗？  
 Can I have a word with you? 我能能借一步说话吗？ 
 Sure,what's on your mind? 当然，你心里在想什么？  
+Have you got your work done for today?  你完成今天的作业了么？  
+No, But maybe the teacher won't ask for it. 没有，老师不一定检查作业。  
