@@ -779,12 +779,19 @@ If you weren’t my friend，there’d be a hole in my life。如果没有你这
 
 This is who I am，nobody says you have to like it。我就是我，没人说一定要你喜欢。
 
+Believe it or not,I saw your house on fire on my way here. 信不信由你，我在来的路上看到你家失火了。
+
+Believe it or not,I am going to America tomorrow. 信不信由你，我明天要去美国了。
+
 ### 11.
 
 You can’t change the past。你没办法改变过去。
 
 Get busy liveing or get busy dieing。要么忙于活着要么忙于死去。
 
+I'll let you konw when he arrives. 他来了我就告诉你。   
+
+let you konw = tell you 告诉你
 
 ### 12.
 
@@ -792,7 +799,7 @@ I wish I could be more like you。我要像你一样就好了。
 
 All life is a game of luck。生活本来就全靠运气。
 
-Hold it  等等  
+Hold it 等等  
 I‘ve moved my stuff out, here is your key。  我的东西搬走了，钥匙还给你。   
 Hold it there,are you serious? You really are moving out? 等等，你是认真的么？你真的要搬走吗？
 
