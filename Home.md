@@ -791,3 +791,8 @@ Get busy liveing or get busy dieing。要么忙于活着要么忙于死去。
 I wish I could be more like you。我要像你一样就好了。
 
 All life is a game of luck。生活本来就全靠运气。
+
+### 15. 
+Can I have a word with you?  能借一步说话吗？  
+Can I have a word with you?  我能能借一步说话吗？ 
+Sure,what's on your mind? 当然，你心里在想什么？
