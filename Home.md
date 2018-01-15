@@ -763,6 +763,12 @@ If you would think of me inadvertently。如果你会不经意想起我。
 
 I want to learn the guitar of a sudden this song in next week 。我要学会忽然之间这首歌的吉他谱。
 
+Their music doesn't really resonate with me  我不太喜欢他们的音乐
+resonate with  与...共鸣
+Their music doesn't really resonate with me  我不太喜欢他们的音乐
+Yeah,their music is quite unique! 是啊，他们的音乐太独特了。
+
+
 ### 09.
 
 The best way to achieve a goal is to devote 100% of your time and energy to it.
@@ -770,6 +776,10 @@ The best way to achieve a goal is to devote 100% of your time and energy to it.
 达到目标的最好的办法就是投入自己百分之百的时间和精力去完成它。
 
 If you weren’t my friend，there’d be a hole in my life。如果没有你这个朋友，我的生活会若有所失。
+
+Don’t take it personally! 不要感情用事、不要放在心上、不要太在意   
+Don’t take it personally,he was in a bad mood.  你可别往心里去，他只是心情不好罢了
+It's easier said than done. 说起来容易，做起来难啊。
 
 ### 10.
 
