@@ -747,15 +747,25 @@ Is the only one of me still sticking to it。只有我一个人还在坚持吗�
 
 If one day I‘ll go，too？如果有一天我也走了呢？
 
+We will come back soon, we couldn't let you alone 我们会很快回来，不会让你一个人战斗！
+
 ### 04.
 
 I hope to have a good farewell before you go。希望在走之前有一次好好的告别。
+
+Never mind 没关系,不要紧    
+Someone stole my wallet! Oh wait, never mind,here it is. 我的钱包丢了！哦，等下，没事哈，在这呢！   
+You just scared the heck out of me!  你吓我一跳！
 
 ### 05.
 
 You say you don’t write English，can’t you stick to it？你说你们都不写英语，就不能坚持一下吗？
 
 Details see the character。细节见人品。
+
+Wear the heart on the sleeve. 毫无保留，毫不掩饰。
+He will never lie to you. he wear his heart on his sleeve. 他才不会骗你，他对你毫无保留的.    
+Really,I don't think so.  是么？  我可不这么认为。
 
 ### 08.
 
