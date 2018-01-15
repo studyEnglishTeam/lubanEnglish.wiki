@@ -792,7 +792,11 @@ I wish I could be more like you。我要像你一样就好了。
 
 All life is a game of luck。生活本来就全靠运气。
 
+Hold it  等等  
+I‘ve moved my stuff out, here is your key。  我的东西搬走了，钥匙还给你。   
+Hold it there,are you serious? You really are moving out? 等等，你是认真的么？你真的要搬走吗？
+
 ### 15. 
-Can I have a word with you?  能借一步说话吗？  
-Can I have a word with you?  我能能借一步说话吗？ 
-Sure,what's on your mind? 当然，你心里在想什么？
+Can I have a word with you? 能借一步说话吗？  
+Can I have a word with you? 我能能借一步说话吗？ 
+Sure,what's on your mind? 当然，你心里在想什么？  
