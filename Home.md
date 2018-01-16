@@ -835,3 +835,6 @@ I am a contented person。我是一个懂得知足的人。
 
 Pay is always rewarding。付出总是有回报的。
 
+### 16.
+   Excuse me Is anyone in that seat next to you ? 请问你边上的座位有人么？
+   Do you min if I put my jacket there            你介意我把夹克放到这里么
