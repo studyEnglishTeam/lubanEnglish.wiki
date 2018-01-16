@@ -833,4 +833,5 @@ No, But maybe the teacher won't ask for it. 没有，老师不一定检查作业
 
 I am a contented person。我是一个懂得知足的人。
 
+Pay is always rewarding。付出总是有回报的。
 
