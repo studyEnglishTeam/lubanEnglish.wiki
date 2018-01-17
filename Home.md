@@ -831,10 +831,17 @@ Sure,what's on your mind? 当然，你心里在想什么？
 Have you got your work done for today?  你完成今天的作业了么？  
 No, But maybe the teacher won't ask for it. 没有，老师不一定检查作业。  
 
-I am a contented person。我是一个懂得知足的人。
+I am a contented person。我是一个懂得知足的人。  
 
-Pay is always rewarding。付出总是有回报的。
+Pay is always rewarding。付出总是有回报的。  
 
 ### 16.
-   Excuse me Is anyone in that seat next to you ? 请问你边上的座位有人么？
-   Do you min if I put my jacket there            你介意我把夹克放到这里么
+   Excuse me Is anyone in that seat next to you ? 请问你边上的座位有人么？ 
+   Do you min if I put my jacket there            你介意我把夹克放到这里么   
+make one's point 言之有理   
+You made your point in this matter,but I have my reason,too.  在这件事情上你说的固然有理，但我也有我的理由.   
+
+### 17.   
+I'm really struggling to...   我在尽力...   
+Hey,Julie! How's the sales?  嗨，朱莉，销售情况怎么样了？   
+We're really struggling to reach the sales target!  我们正在尽力达到销售目标！
