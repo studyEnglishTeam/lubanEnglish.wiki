@@ -864,3 +864,7 @@ Your life is a result of you choices you make，If you don’t like your life it
 I am all for it!  我完全同意/我举双手赞成   
 Dear，I want to learn English during my free time! 亲爱的，我想利用业余时间学习英语！   
 That's great,I am all for it.  挺好的，我举双手赞成
+
+The biggest failure of life，is to give up。人生最大的失败就是放弃。
+
+Believe in yourself first， and then others will believe you。先相信自己，别人才会相信你。
