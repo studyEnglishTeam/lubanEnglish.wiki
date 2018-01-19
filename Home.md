@@ -857,6 +857,9 @@ He's about my age.   他跟我差不多大./ 他岁数跟我差不多.
 He's about my age, but he handles things more neatly than me! 他与我同岁，但做事比我成熟多了。   
 So you'd better work harder. 所以你也要加油咯！  
 
+Your life is a result of you choices you make，If you don’t like your life it time to start making better choices。
+你的生活是由你自己的选择造成的，如果你不喜欢现在的生活，是时候做些更好的选择了。
+
 ### 19.   
 I am all for it!  我完全同意/我举双手赞成   
 Dear，I want to learn English during my free time! 亲爱的，我想利用业余时间学习英语！   
