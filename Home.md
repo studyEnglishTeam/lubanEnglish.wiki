@@ -850,3 +850,8 @@ We're really struggling to reach the sales target!  我们正在尽力达到销�
 He's about my age.   他跟我差不多大./ 他岁数跟我差不多.
 He's about my age, but he handles things more neatly than me! 他与我同岁，但做事比我成熟多了。   
 So you'd better work harder. 所以你也要加油咯！  
+
+### 19.   
+I am all for it!  我完全同意/我举双手赞成   
+Dear，I want to learn English during my free time! 亲爱的，我想利用业余时间学习英语！   
+That's great,I am all for it.  挺好的，我举双手赞成
