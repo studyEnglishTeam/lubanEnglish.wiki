@@ -850,6 +850,8 @@ I'm really struggling to...   我在尽力...
 Hey,Julie! How's the sales?  嗨，朱莉，销售情况怎么样了？   
 We're really struggling to reach the sales target!  我们正在尽力达到销售目标！
 
+I am not rejecting you，I'm just protecting myself。我不是在拒绝你，只是在保护我自己。
+
 ### 18.   
 He's about my age.   他跟我差不多大./ 他岁数跟我差不多.
 He's about my age, but he handles things more neatly than me! 他与我同岁，但做事比我成熟多了。   
