@@ -845,3 +845,8 @@ You made your point in this matter,but I have my reason,too.  在这件事情上
 I'm really struggling to...   我在尽力...   
 Hey,Julie! How's the sales?  嗨，朱莉，销售情况怎么样了？   
 We're really struggling to reach the sales target!  我们正在尽力达到销售目标！
+
+### 18.   
+He's about my age.   他跟我差不多大./ 他岁数跟我差不多.
+He's about my age, but he handles things more neatly than me! 他与我同岁，但做事比我成熟多了。   
+So you'd better work harder. 所以你也要加油咯！  
