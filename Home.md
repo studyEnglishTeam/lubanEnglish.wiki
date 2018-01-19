@@ -839,7 +839,11 @@ Pay is always rewarding。付出总是有回报的。
    Excuse me Is anyone in that seat next to you ? 请问你边上的座位有人么？ 
    Do you min if I put my jacket there            你介意我把夹克放到这里么   
 make one's point 言之有理   
-You made your point in this matter,but I have my reason,too.  在这件事情上你说的固然有理，但我也有我的理由.   
+You made your point in this matter,but I have my reason,too.  在这件事情上你说的固然有理，但我也有我的理由.  
+
+Wherever you go，no matter what the weather，always bring your own sunshine。无论去哪，无论什么天气，都要带着自己的阳光。
+
+That's the worst part. Liking someone so much and knowing he'll never feel the same way. 世界上最可悲的事情就是你深恋着他，心里清楚得很，他不可能给你任何回应。
 
 ### 17.   
 I'm really struggling to...   我在尽力...   
