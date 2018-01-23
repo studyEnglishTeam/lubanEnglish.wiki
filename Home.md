@@ -867,4 +867,17 @@ That's great,I am all for it.  挺好的，我举双手赞成
 
 The biggest failure of life，is to give up。人生最大的失败就是放弃。
 
-Believe in yourself first， and then others will believe you。先相信自己，别人才会相信你。
+Believe in yourself first， and then others will believe you。先相信自己，别人才会相信你。    
+Go ahead!  好的，开始吧！   
+We are going to the concert tonight,You're coming or not?  一会儿我们去听演唱会，你来么？    
+You guys go ahead,I'll join you later 你们先去吧，我一会儿就到。   
+
+### 22.   
+I'm against it 我不同意。    
+I really wanna to do this.  But my parents are against it 我真的很想做这件事，但我父母很反对。    
+They must have their own reasons.  他们一定有他们的理由.    
+
+### 23.   
+We're on the brink of going bankrupt.  我们已经处在破产的边缘了！    
+We don't have any money now,We're on the brink of going bankrupt. 我们没钱了，我们已经处在破产的边缘了！   
+Don't worry，let me handle that. 别担心，钱的问题我来解决。
