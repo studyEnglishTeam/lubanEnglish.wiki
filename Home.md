@@ -875,9 +875,18 @@ You guys go ahead,I'll join you later 你们先去吧，我一会儿就到。
 ### 22.   
 I'm against it 我不同意。    
 I really wanna to do this.  But my parents are against it 我真的很想做这件事，但我父母很反对。    
-They must have their own reasons.  他们一定有他们的理由.    
+They must have their own reasons.  他们一定有他们的理由.  
+
+Perseverance will win。坚持就会胜利。
+
+Let’s face it。面对现实吧。  
 
 ### 23.   
 We're on the brink of going bankrupt.  我们已经处在破产的边缘了！    
 We don't have any money now,We're on the brink of going bankrupt. 我们没钱了，我们已经处在破产的边缘了！   
 Don't worry，let me handle that. 别担心，钱的问题我来解决。
+
+Where do you want to meet？你想在哪里见面？
+
+A lost change never retures。错过的机会永不再来。
+
