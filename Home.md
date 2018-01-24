@@ -893,3 +893,7 @@ A lost change never retures。错过的机会永不再来。
 he’s a year older than Keith, but he looks younger.他比keith年龄大一些，但是他看起来更年轻   
 
 he can spend more time with his grandchilder 他经常和他的孙子呆在一起
+
+### 24.
+    How are you still single? You’re so great 你怎么还单身着!你人这么好.  
+  　It’ll happen when you least expect it. 爱情将会发生在你最不经意的时候
