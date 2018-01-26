@@ -897,3 +897,6 @@ he can spend more time with his grandchilder 他经常和他的孙子呆在一�
 ### 24.
     How are you still single? You’re so great 你怎么还单身着!你人这么好.  
   　It’ll happen when you least expect it. 爱情将会发生在你最不经意的时候
+#### 26.
+   What programs do you often watch? 你通常看什么节目啊?   
+   I enjoy watching sports news. 我喜欢看体育新闻。
